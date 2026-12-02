@@ -23,7 +23,7 @@ const match = (tpl, p) => {
 http.createServer(async (req, res) => {
   const u = new URL(req.url, 'http://x');
   const who = whoOf(req);
-  if (u.pathname === '/.auth/me') { res.end(JSON.stringify({ clientPrincipal: who ? { userDetails: who, identityProvider: 'aad' } : null })); return; }
+  if (u.pathname === '/.auth/me') { res.end(JSON.stringify({ clientPrincipal: who && process.env.DEMO_MODE !== 'true' ? { userDetails: who, identityProvider: 'aad' } : null })); return; } // demo: no sign-in, like the hosted site
   if (u.pathname.startsWith('/.auth/')) { res.writeHead(302, { Location: u.searchParams.get('post_login_redirect_uri') || u.searchParams.get('post_logout_redirect_uri') || '/' }); res.end(); return; }
   if (/^\/invite\/[\w-]+\/?$/.test(u.pathname)) u.pathname = '/invite.html';
   if (u.pathname.startsWith('/api/')) {

@@ -4281,13 +4281,14 @@
   async function loadUser() {
     try {
       const res = await fetch('/.auth/me');
-      if (!res.ok) return;
-      const { clientPrincipal } = await res.json();
-      if (!clientPrincipal) return;
-      window.dispatchUserEmail = clientPrincipal.userDetails; // chat.js signs in to Acme Chat with this account
+      const { clientPrincipal } = res.ok ? await res.json() : {};
+      // No sign-in (public demo mode): fall through to /api/me, which answers for the demo user.
+      if (clientPrincipal) {
+      window.dispatchUserEmail = clientPrincipal.userDetails;
       $('user').textContent = clientPrincipal.userDetails;
       $('avatar').textContent = clientPrincipal.userDetails.slice(0, 1).toUpperCase();
       $('sideUserName').textContent = clientPrincipal.userDetails.split('@')[0];
+      }
     } catch { /* local dev without auth */ }
     try {
       const me = await api('/me');
