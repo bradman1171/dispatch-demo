@@ -1,0 +1,96 @@
+{
+  "_about": "Onsite routine visits, from Onsite Routine Visits.xlsx (Nov 2026) with Della's answers of Nov 29 applied. Edit here; the board, Find Company and Add to Next Visit all read this file. Week 1 / Week 2 alternate every Monday from the anchor; the anchor Monday is Week 2. Calls, emails, meetings and items moved to Helpdesk are left out on purpose.",
+  "anchor": "2026-11-30",
+  "anchorWeek": 2,
+  "states": ["Florida", "Idaho", "Indiana", "New Jersey", "Texas", "Utah", "Washington"],
+  "routes": [
+    {
+      "id": "lone-pine",
+      "state": "Idaho",
+      "area": "Ironwood",
+      "tz": "America/Boise",
+      "rotation": true,
+      "flexibleOrder": true,
+      "note": "Flexible order · No fixed times",
+      "weeks": {
+        "1": {
+          "1": { "area": "Ironwood", "stops": ["Greystone Nash Smiles", "Fenwick Bellwether and Associates", "Keystone Build Solutions Company"] },
+          "2": { "stops": ["Fernhill/Merrick Aspenridge", "Fenwick Dovetail", "The Fenwick Group"] },
+          "3": { "stops": ["Prairie", "Fenwick Hollowell", { "name": "Alcott Electric", "monthlyWindow": true }, { "name": "Vireo Nyland Financial", "monthlyWindow": true }] },
+          "4": { "stops": ["Fairmont Larkspur", { "name": "RHJW Greystone Mercantile Distillers", "monthlyWindow": true }] },
+          "5": { "stops": ["Oakmont Bramble and Sparrow"] }
+        },
+        "2": {
+          "1": { "area": "Elkhorn", "stops": ["Ives Stillwater Dental", "Fenwick Bellwether and Associates Mallory", "Willowby Consulting Services", "Jasperton Snacks"] },
+          "2": { "stops": ["Fernhill/Merrick Aspenridge", "Oswin Dental", "The Fenwick Group"] },
+          "3": { "stops": ["Prairie", "Fenwick Hollowell", { "name": "Alcott Electric", "monthlyWindow": true }, { "name": "Vireo Nyland Financial", "monthlyWindow": true }] },
+          "4": { "stops": ["Fairmont Larkspur", { "name": "RHJW Greystone Mercantile Distillers", "monthlyWindow": true }] },
+          "5": { "stops": ["Oakmont Bramble and Sparrow", { "name": "Fenwick RV", "monthlyWindow": true }] }
+        }
+      },
+      "floaters": [
+        { "name": "International Wynford Inc", "hint": "Once a month if needed · usually week 3 or 4, Wednesday or Thursday" },
+        { "name": "Alcott Electric", "hint": "Monthly · stop by in an open Wednesday window" },
+        { "name": "Vireo Nyland Financial", "hint": "Monthly · stop by in an open Wednesday window" },
+        { "name": "RHJW Greystone Mercantile Distillers", "hint": "Monthly · stop by in an open Thursday window" },
+        { "name": "Fenwick RV", "hint": "Monthly · stop by in an open Friday window" }
+      ]
+    },
+    {
+      "id": "fox-run",
+      "state": "Utah",
+      "area": "Birch Harbor",
+      "tz": "America/Denver",
+      "rotation": false,
+      "flexibleOrder": true,
+      "note": "Flexible order · Times vary with the visit",
+      "notes": ["Avoid arriving between 12:00 and 1:00; clients may not be available.", "Fairbanks Dental on Tuesdays is the exception (they regularly take lunch at 1:00).", "Afternoons are left open as a cushion for longer visits. Wednesday afternoons stay free."],
+      "weeks": {
+        "1": {
+          "1": { "stops": [{ "name": "Summitline Capital", "note": "Email ahead" }] },
+          "2": { "stops": ["Elmstead Timberline", "Jadestone Connection", "Fairbanks Dental"] },
+          "3": { "stops": ["Corvid Polaris Motor Company", "Upton Ashgrove"] },
+          "4": { "stops": ["Corvid Ember Family Medicine", "Bayside and Associates"] }
+        }
+      },
+      "floaters": [
+        { "name": "Lennox Dental", "rule": { "nth": 1, "dow": 2 }, "hint": "1st Tuesday" },
+        { "name": "Joslin CPAs", "rule": { "nth": 1, "dow": 2 }, "hint": "1st Tuesday" },
+        { "name": "Corvid Eldridge", "rule": { "nth": 1, "dow": 3 }, "hint": "1st Wednesday" },
+        { "name": "Fenwick Diesel Performance", "rule": { "nth": 1, "dow": 4 }, "hint": "1st Thursday" },
+        { "name": "Carrow County Solid Waste", "coordinated": true, "hint": "Coordinated With Client · Date Not Set" },
+        { "name": "Wexford Inlet", "coordinated": true, "hint": "Coordinated With Client · Date Not Set" },
+        { "name": "Ashby / Owl Creek", "notCompany": true, "area": "Owl Creek", "hint": "Monthly visits in the Ashby and Owl Creek area · Date Not Set" }
+      ]
+    },
+    {
+      "id": "texas",
+      "state": "Texas",
+      "area": "Texas",
+      "tz": "America/Chicago",
+      "rotation": false,
+      "flexibleOrder": true,
+      "note": "Times vary with the visit",
+      "weeks": { "1": {} },
+      "floaters": [
+        { "name": "Hawthorne Kestrel", "rule": { "nth": 3, "dow": 2 }, "hint": "3rd Tuesday afternoon", "time": "afternoon" }
+      ]
+    },
+    {
+      "id": "indiana",
+      "state": "Indiana",
+      "area": "Indiana",
+      "tz": "America/Indiana/Indianapolis",
+      "rotation": false,
+      "flexibleOrder": true,
+      "note": "Times vary with the visit",
+      "weeks": {
+        "1": {
+          "2": { "stops": [{ "name": "Tolland", "minutes": 160 }] },
+          "3": { "stops": [{ "name": "Abernathy FMH", "minutes": 137 }] }
+        }
+      },
+      "floaters": []
+    }
+  ]
+}

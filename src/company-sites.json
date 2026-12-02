@@ -1,0 +1,1104 @@
+{
+ "source": "Sample data for the demo (made-up addresses).",
+ "sites": {
+  "Kingsley Employer Solutions": [
+   {
+    "site": "Main",
+    "address": "475 Maple Dr Ste 121, Larkfield, ID 22811"
+   }
+  ],
+  "Kilmer Tech": [
+   {
+    "site": "Main",
+    "address": "4169 Elm St, Larkfield, UT 18305"
+   }
+  ],
+  "Clearbreath Health Network": [
+   {
+    "site": "Main",
+    "address": "3641 Park Blvd, Maple Grove, VA 89447"
+   }
+  ],
+  "Willowby Consulting Services": [
+   {
+    "site": "Main",
+    "address": "4205 Maple Dr, Hawk Ridge, ID 76605"
+   }
+  ],
+  "Gresham 1 Disaster Solutions": [
+   {
+    "site": "Main",
+    "address": "4378 Pioneer Pkwy, Juniper Bend, UT 78578"
+   }
+  ],
+  "Halcyon Engineering & Design, Inc": [
+   {
+    "site": "Main",
+    "address": "2136 Mill Rd, Juniper Bend, UT 68658"
+   },
+   {
+    "site": "Idaho Location",
+    "address": "1133 Industrial Rd Ste 326, Pinecrest, ID 19508"
+   }
+  ],
+  "Bright Horizon Foundation": [
+   {
+    "site": "Main",
+    "address": "1981 Industrial Rd Ste 255, Larkfield, WY 26036"
+   }
+  ],
+  "Ridgeview Heritage Charter School": [
+   {
+    "site": "Main",
+    "address": "1275 Lakeside Ave, Pinecrest, ID 28740"
+   }
+  ],
+  "Draycott Sales Tax, LLC": [
+   {
+    "site": "Main",
+    "address": "2083 Mill Rd Ste 339, Juniper Bend, UT 22337"
+   },
+   {
+    "site": "Texas",
+    "address": "4001 Oak Ave, Owl Creek, UT 39322"
+   },
+   {
+    "site": "Headquarters",
+    "address": "1332 Lakeside Ave, Maple Grove, TX 62928"
+   }
+  ],
+  "Tolland Therapeutics Inc": [
+   {
+    "site": "Warren",
+    "address": "2788 Industrial Rd Ste 263, Millbrook, NJ 57966"
+   },
+   {
+    "site": "Ameriplex",
+    "address": "169 Park Blvd, Hawk Ridge, IN 12370"
+   },
+   {
+    "site": "Melton",
+    "address": "3158 Park Blvd, Silver Lake, IN 77143"
+   },
+   {
+    "site": "Corporate Office",
+    "address": "934 Mill Rd, Sage Flats, ID 23733"
+   }
+  ],
+  "Alcott Electric": [
+   {
+    "site": "Main",
+    "address": "698 Commerce Way Ste 192, Silver Lake, ID 26981"
+   }
+  ],
+  "Keystone STX Services": [
+   {
+    "site": "Main",
+    "address": "3469 Business Loop, Owl Creek, FL 43896"
+   }
+  ],
+  "Mayfield Brothers Electric": [
+   {
+    "site": "Main",
+    "address": "3335 Oak Ave, Maple Grove, UT 84789"
+   }
+  ],
+  "Astra Counsel (DO NOT USE)": [
+   {
+    "site": "Main",
+    "address": "4061 Lakeside Ave, Silver Lake, DC 17540"
+   },
+   {
+    "site": "Main Office",
+    "address": "1511 Industrial Rd, Silver Lake, VA 12206"
+   }
+  ],
+  "Dempsey Huxley Selwyn": [
+   {
+    "site": "Main",
+    "address": "735 Pioneer Pkwy Ste 213, Millbrook, UT 44662"
+   },
+   {
+    "site": "Hotel",
+    "address": "1006 Elm St Ste 383, Redstone, UT 45108"
+   }
+  ],
+  "Fabian Kelton": [
+   {
+    "site": "Main",
+    "address": "1068 Main St, Juniper Bend, TX 24346"
+   }
+  ],
+  "Kingsford's Golf Lounge": [
+   {
+    "site": "Main",
+    "address": "1332 Commerce Way Ste 203, Sage Flats, UT 50893"
+   }
+  ],
+  "Northgate Cedarline Lodge": [
+   {
+    "site": "Main",
+    "address": "2508 Ridge Rd, Silver Lake, UT 68417"
+   }
+  ],
+  "Northgate Cedarline Ski Resort": [
+   {
+    "site": "Main",
+    "address": "4106 Canyon View Dr Ste 277, Larkfield, UT 12380"
+   }
+  ],
+  "Northgate Cedarline Town": [
+   {
+    "site": "Main",
+    "address": "2061 Main St Ste 358, Maple Grove, UT 34832"
+   }
+  ],
+  "Vale Roofing": [
+   {
+    "site": "Main",
+    "address": "4222 Elm St Ste 328, Millbrook, ID 96287"
+   },
+   {
+    "site": "Owl Creek",
+    "address": "3550 Canyon View Dr, Owl Creek, UT 61522"
+   }
+  ],
+  "Vale Steel": [
+   {
+    "site": "Main",
+    "address": "4160 Commerce Way, Juniper Bend, ID 54918"
+   }
+  ],
+  "Radley Corwin Construction": [
+   {
+    "site": "Main",
+    "address": "1637 Business Loop, Fox Run, ID 93358"
+   }
+  ],
+  "Ivorybrook Sagebrush Orthodontics": [
+   {
+    "site": "Main",
+    "address": "1154 Industrial Rd, Fairhaven, UT 27015"
+   },
+   {
+    "site": "West Office",
+    "address": "126 Center St, Sage Flats, UT 43501"
+   }
+  ],
+  "Oakhurst Chapel": [
+   {
+    "site": "Main",
+    "address": "3538 Oak Ave Ste 295, Owl Creek, UT 76314"
+   }
+  ],
+  "Rutland Financial": [
+   {
+    "site": "Main",
+    "address": "2319 Market St Ste 250, Fairhaven, UT 70221"
+   }
+  ],
+  "Vireo Nyland Financial": [
+   {
+    "site": "Main",
+    "address": "1528 Oak Ave Ste 101, Silver Lake, ID 57728"
+   }
+  ],
+  "KGXRM Corvid Eldridge Corp Mortgage Agency": [
+   {
+    "site": "Main",
+    "address": "2704 Ridge Rd, Fairhaven, UT 50573"
+   }
+  ],
+  "Corvid Eldridge Corporation": [
+   {
+    "site": "Main",
+    "address": "1794 Park Blvd Ste 271, Redstone, UT 20995"
+   }
+  ],
+  "Corvid Eastbrook RV": [
+   {
+    "site": "Main",
+    "address": "3898 Commerce Way, Juniper Bend, UT 42529"
+   }
+  ],
+  "Corvid Polaris Motor Company": [
+   {
+    "site": "Main",
+    "address": "4144 Pioneer Pkwy Ste 235, Owl Creek, UT 21764"
+   }
+  ],
+  "Corvid Bexley Service District": [
+   {
+    "site": "Main Office",
+    "address": "1188 Industrial Rd, Redstone, UT 12948"
+   }
+  ],
+  "Corvid Ember Family Medicine": [
+   {
+    "site": "Main",
+    "address": "2464 Commerce Way, Millbrook, UT 86753"
+   },
+   {
+    "site": "Secondary",
+    "address": "4345 Business Loop, Lone Pine, UT 88192"
+   }
+  ],
+  "Corvid Orrin Family Dentistry": [
+   {
+    "site": "North Office",
+    "address": "3200 Pioneer Pkwy, Hawk Ridge, UT 29590"
+   }
+  ],
+  "Corvid Veterinary Clinic": [
+   {
+    "site": "Main",
+    "address": "2337 Lakeside Ave, Copper Ridge, UT 15739"
+   }
+  ],
+  "Kipling 21 Silverline Realty": [
+   {
+    "site": "Main",
+    "address": "4212 Canyon View Dr, Fox Run, UT 76262"
+   }
+  ],
+  "Kipling 21 Northstar. K": [
+   {
+    "site": "Main",
+    "address": "1151 Mill Rd, Maple Grove, UT 84511"
+   }
+  ],
+  "ZT Charitable": [
+   {
+    "site": "Main",
+    "address": "141 Business Loop, Larkfield, UT 99508"
+   }
+  ],
+  "Newcastle Valentine Insurance": [
+   {
+    "site": "Main",
+    "address": "1893 Center St Ste 168, Lone Pine, UT 57278"
+   }
+  ],
+  "Halston Remington Kingsley": [
+   {
+    "site": "Main",
+    "address": "869 Industrial Rd, Maple Grove, UT 16655"
+   }
+  ],
+  "Islington Westwind Group LLC": [
+   {
+    "site": "Main",
+    "address": "164 Canyon View Dr, Juniper Bend, IN 74132"
+   }
+  ],
+  "Keystone Build Solutions Company": [
+   {
+    "site": "Main",
+    "address": "2170 Main St, Millbrook, ID 75925"
+   }
+  ],
+  "Birchwood Dunstan": [
+   {
+    "site": "Ironwood",
+    "address": "4394 Center St, Millbrook, ID 72109"
+   },
+   {
+    "site": "Bramblewood Location",
+    "address": "2075 Pioneer Pkwy Ste 235, Juniper Bend, ID 36898"
+   },
+   {
+    "site": "South Office",
+    "address": "1900 Lakeside Ave, Hawk Ridge, UT 74742"
+   }
+  ],
+  "Summitline Capital": [
+   {
+    "site": "Main",
+    "address": "3143 Center St, Lone Pine, NV 47659"
+   },
+   {
+    "site": "Pinecrest, UT Location",
+    "address": "392 Market St, Juniper Bend, UT 20154"
+   }
+  ],
+  "Lennox Dental": [
+   {
+    "site": "Main",
+    "address": "4922 Oak Ave, Lone Pine, UT 49900"
+   }
+  ],
+  "Umberly Lending Group": [
+   {
+    "site": "Main",
+    "address": "4661 Oak Ave Ste 131, Hawk Ridge, UT 45228"
+   }
+  ],
+  "Evergreen Source": [
+   {
+    "site": "Main",
+    "address": "825 Lakeside Ave Ste 350, Silver Lake, UT 77703"
+   }
+  ],
+  "Indigo Pinnacle Construction": [
+   {
+    "site": "Main",
+    "address": "2349 Elm St, Larkfield, UT 25532"
+   }
+  ],
+  "Rosewood Neville Inc": [
+   {
+    "site": "Main",
+    "address": "4508 Maple Dr, Millbrook, UT 71989"
+   }
+  ],
+  "Everly": [
+   {
+    "site": "Main",
+    "address": "153 Commerce Way, Owl Creek, UT 76403"
+   }
+  ],
+  "Verdant kerrigan Association for Disabled Citizens Inc": [
+   {
+    "site": "Main",
+    "address": "3691 Commerce Way, Sage Flats, AZ 37618"
+   }
+  ],
+  "Ellridge Services and Consulting": [
+   {
+    "site": "Main",
+    "address": "621 Market St Ste 368, Silver Lake, ID 57127"
+   }
+  ],
+  "Paxton Vanguard Construction": [
+   {
+    "site": "Main",
+    "address": "1096 Market St, Maple Grove, UT 46643"
+   }
+  ],
+  "Fairmont Larkspur": [
+   {
+    "site": "Main",
+    "address": "933 Lakeside Ave, Hawk Ridge, ID 73719"
+   }
+  ],
+  "Irving CPA": [
+   {
+    "site": "Main",
+    "address": "3238 Main St Ste 351, Lone Pine, FL 69082"
+   }
+  ],
+  "Ives Aspenridge Resort": [
+   {
+    "site": "Main",
+    "address": "3331 Commerce Way, Redstone, UT 55083"
+   }
+  ],
+  "Ives Stillwater Dental Care": [
+   {
+    "site": "Main",
+    "address": "3091 Park Blvd Ste 269, Fairhaven, ID 52539"
+   }
+  ],
+  "Halstead Healthcare Family Medicine": [
+   {
+    "site": "Main",
+    "address": "2781 Business Loop, Sage Flats, UT 35656"
+   }
+  ],
+  "Beacon Exterior LLC": [
+   {
+    "site": "Main",
+    "address": "106 Mill Rd, Silver Lake, UT 58787"
+   }
+  ],
+  "Hearth": [
+   {
+    "site": "Main",
+    "address": "542 Industrial Rd, Owl Creek, ID 87224"
+   }
+  ],
+  "Abernathy FMH Engineering": [
+   {
+    "site": "Main",
+    "address": "635 Park Blvd, Larkfield, IN 46065"
+   },
+   {
+    "site": "East Office",
+    "address": "405 Commerce Way Ste 246, Lone Pine, PA 29518"
+   },
+   {
+    "site": "Southeast Office",
+    "address": "2052 Commerce Way, Pinecrest, AL 34883"
+   }
+  ],
+  "Hearthstone Family Healthcare": [
+   {
+    "site": "Main",
+    "address": "3068 Pioneer Pkwy, Sage Flats, UT 13802"
+   }
+  ],
+  "Upland - Albion Cascade": [
+   {
+    "site": "Main",
+    "address": "3287 Mill Rd, Maple Grove, UT 81988"
+   }
+  ],
+  "Riverbend9 Communications": [
+   {
+    "site": "Main",
+    "address": "1676 Lakeside Ave Ste 310, Hawk Ridge, UT 90598"
+   }
+  ],
+  "Lowell X Truro": [
+   {
+    "site": "Main",
+    "address": "1145 Canyon View Dr, Hawk Ridge, UT 16419"
+   }
+  ],
+  "Nolan Elkhart": [
+   {
+    "site": "Main",
+    "address": "1052 Oak Ave, Pinecrest, TX 46929"
+   }
+  ],
+  "Jasperton Snacks": [
+   {
+    "site": "Main",
+    "address": "2449 Commerce Way, Lone Pine, ID 44100"
+   }
+  ],
+  "Garnet Pool Plaster & Repair": [
+   {
+    "site": "Main",
+    "address": "3337 Canyon View Dr Ste 347, Maple Grove, UT 97670"
+   }
+  ],
+  "Elmstead Timberline": [
+   {
+    "site": "Main",
+    "address": "3240 Center St Ste 182, Millbrook, UT 37246"
+   },
+   {
+    "site": "Birch Harbor Prints",
+    "address": "4110 Mill Rd, Maple Grove, UT 38839"
+   }
+  ],
+  "Easton Plateau RV Resort": [
+   {
+    "site": "Main",
+    "address": "3720 Mill Rd, Larkfield, UT 68977"
+   }
+  ],
+  "Easton Alder Ostrander-Mercer": [
+   {
+    "site": "Main",
+    "address": "3511 Oak Ave, Juniper Bend, ID 21890"
+   }
+  ],
+  "Jadestone Connection": [
+   {
+    "site": "Main",
+    "address": "1441 Park Blvd, Pinecrest, UT 41342"
+   }
+  ],
+  "Montclair Ironleaf, LLC": [
+   {
+    "site": "Main",
+    "address": "3027 Commerce Way, Juniper Bend, UT 12632"
+   }
+  ],
+  "Ridgeline Blythe": [
+   {
+    "site": "Main",
+    "address": "3391 Industrial Rd, Maple Grove, ID 37525"
+   }
+  ],
+  "Nimbus Garrick Redfern": [
+   {
+    "site": "Main",
+    "address": "3097 Commerce Way, Fairhaven, UT 75292"
+   }
+  ],
+  "Bayside and Associates": [
+   {
+    "site": "Main",
+    "address": "2283 Market St, Copper Ridge, UT 75981"
+   }
+  ],
+  "Upton Ashgrove": [
+   {
+    "site": "Main",
+    "address": "4345 Canyon View Dr, Owl Creek, UT 38306"
+   }
+  ],
+  "Greystone Nash Delmar District": [
+   {
+    "site": "Main",
+    "address": "768 Commerce Way, Redstone, ID 62396"
+   }
+  ],
+  "Greystone Nash DXV": [
+   {
+    "site": "Main",
+    "address": "3662 Industrial Rd, Owl Creek, ID 12858"
+   }
+  ],
+  "Greystone Nash Smiles": [
+   {
+    "site": "Main",
+    "address": "1052 Main St, Larkfield, ID 72032"
+   }
+  ],
+  "Pemberton LLC": [
+   {
+    "site": "Main",
+    "address": "4820 Elm St Ste 300, Sage Flats, UT 79187"
+   }
+  ],
+  "Pryor MTC": [
+   {
+    "site": "Physical Address",
+    "address": "3845 Elm St Ste 155, Juniper Bend, ID 30234"
+   }
+  ],
+  "Brightwater Service Solutions": [
+   {
+    "site": "Main",
+    "address": "1255 Ridge Rd, Millbrook, UT 94849"
+   },
+   {
+    "site": "Ironwood Office",
+    "address": "3756 Center St, Fairhaven, ID 10179"
+   }
+  ],
+  "XZG Express Inc": [
+   {
+    "site": "Main",
+    "address": "1039 Maple Dr, Fairhaven, UT 94607"
+   }
+  ],
+  "Lantern County Care and Goldcrest": [
+   {
+    "site": "Main",
+    "address": "2498 Oak Ave, Maple Grove, TX 93399"
+   }
+  ],
+  "R and R Enterprise Holdings": [
+   {
+    "site": "Main",
+    "address": "3593 Lakeside Ave, Millbrook, ID 19221"
+   }
+  ],
+  "LL's Window Cleaning and Blinds": [
+   {
+    "site": "Main",
+    "address": "2470 Ridge Rd, Juniper Bend, UT 60866"
+   }
+  ],
+  "Arbor Law": [
+   {
+    "site": "Main",
+    "address": "2147 Maple Dr, Fairhaven, CA 11371"
+   }
+  ],
+  "Sheffield Benefits Group": [
+   {
+    "site": "Main",
+    "address": "4413 Commerce Way, Silver Lake, UT 51465"
+   }
+  ],
+  "Pendleton Zephyr Women's Center": [
+   {
+    "site": "Main - Forney",
+    "address": "1995 Elm St, Maple Grove, TX 42382"
+   },
+   {
+    "site": "New Location - Rockwall",
+    "address": "249 Industrial Rd, Silver Lake, TX 17249"
+   },
+   {
+    "site": "Second Location - Rowlett",
+    "address": "188 Maple Dr, Lone Pine, TX 94825"
+   }
+  ],
+  "Quarrystone Flooring Center": [
+   {
+    "site": "Main",
+    "address": "3450 Center St Ste 317, Sage Flats, UT 58525"
+   }
+  ],
+  "Harlow and Delancey Orthopedic Surgery": [
+   {
+    "site": "Main",
+    "address": "1867 Elm St Ste 273, Fox Run, ID 65123"
+   }
+  ],
+  "Fairbanks Dental": [
+   {
+    "site": "Main",
+    "address": "2978 Canyon View Dr, Fairhaven, UT 48287"
+   }
+  ],
+  "Foxglove Mining": [
+   {
+    "site": "Main",
+    "address": "4145 Center St Ste 202, Silver Lake, UT 35419"
+   }
+  ],
+  "Bexley Meridian": [
+   {
+    "site": "Main",
+    "address": "1900 Elm St Ste 251, Millbrook, UT 91736"
+   }
+  ],
+  "Bexley Driftwood Lodge": [
+   {
+    "site": "Main",
+    "address": "4071 Market St Ste 214, Hawk Ridge, UT 64660"
+   }
+  ],
+  "XLRT Inc": [
+   {
+    "site": "Main",
+    "address": "472 Market St Ste 301, Fairhaven, ID 37911"
+   }
+  ],
+  "Ralford of Our Linddale Catholic School": [
+   {
+    "site": "Main",
+    "address": "203 Market St Ste 126, Fox Run, IN 17882"
+   }
+  ],
+  "Tidewater Electric": [
+   {
+    "site": "Main",
+    "address": "1518 Industrial Rd, Fox Run, ID 51182"
+   }
+  ],
+  "Brisbane Thornbury LLC": [
+   {
+    "site": "Main",
+    "address": "937 Center St, Pinecrest, UT 34993"
+   }
+  ],
+  "Larkin Industrial Solutions": [
+   {
+    "site": "Main",
+    "address": "1529 Canyon View Dr, Fox Run, OH 71291"
+   }
+  ],
+  "Orchard-Electric": [
+   {
+    "site": "Main",
+    "address": "271 Commerce Way, Redstone, UT 59005"
+   }
+  ],
+  "Winslow Emberly": [
+   {
+    "site": "Main",
+    "address": "2727 Elm St Ste 101, Millbrook, UT 46674"
+   }
+  ],
+  "Rosscrest Larkspur Solutions": [
+   {
+    "site": "Main",
+    "address": "671 Park Blvd, Sage Flats, UT 26214"
+   }
+  ],
+  "Holloway Film & Motion": [
+   {
+    "site": "Main",
+    "address": "4606 Pioneer Pkwy Ste 282, Larkfield, FL 50461"
+   }
+  ],
+  "Whitby Accounting": [
+   {
+    "site": "Main",
+    "address": "3552 Center St Ste 342, Juniper Bend, UT 58852"
+   }
+  ],
+  "Torque Diesel Inc.": [
+   {
+    "site": "Main",
+    "address": "4446 Mill Rd, Pinecrest, UT 57742"
+   }
+  ],
+  "Thistle Public Relations": [
+   {
+    "site": "Main",
+    "address": "3897 Main St, Juniper Bend, AL 91973"
+   }
+  ],
+  "Darrow Floor Coverings": [
+   {
+    "site": "Main",
+    "address": "3325 Main St, Hawk Ridge, UT 18202"
+   },
+   {
+    "site": "Owl Creek",
+    "address": "517 Commerce Way Ste 132, Sage Flats, UT 89379"
+   }
+  ],
+  "Oakmont Glenmore and Sparrow PLLC": [
+   {
+    "site": "Main",
+    "address": "2787 Park Blvd Ste 122, Silver Lake, ID 51482"
+   }
+  ],
+  "ProLedger Accounting": [
+   {
+    "site": "Main",
+    "address": "2267 Commerce Way Ste 133, Fairhaven, UT 40653"
+   }
+  ],
+  "Prairie Associates": [
+   {
+    "site": "Main",
+    "address": "888 Elm St, Hawk Ridge, ID 60661"
+   }
+  ],
+  "Underhill Accounting inc": [
+   {
+    "site": "Office",
+    "address": "2066 Mill Rd, Hawk Ridge, UT 27394"
+   }
+  ],
+  "Dunewood, Inc": [
+   {
+    "site": "Main",
+    "address": "4077 Oak Ave Ste 255, Owl Creek, ID 29833"
+   }
+  ],
+  "Realty Ardent": [
+   {
+    "site": "Elkhorn",
+    "address": "4984 Maple Dr, Pinecrest, ID 70395"
+   }
+  ],
+  "Quillon Torrance Transit": [
+   {
+    "site": "Main",
+    "address": "2974 Pioneer Pkwy, Millbrook, UT 77093"
+   }
+  ],
+  "Joslin CPAs": [
+   {
+    "site": "Main",
+    "address": "1626 Industrial Rd, Juniper Bend, UT 63445"
+   }
+  ],
+  "Sterling Mosswood Ranch": [
+   {
+    "site": "Main",
+    "address": "540 Canyon View Dr Ste 382, Maple Grove, UT 52697"
+   }
+  ],
+  "Glacier Fitness": [
+   {
+    "site": "Birch Harbor",
+    "address": "1326 Industrial Rd, Millbrook, UT 44719"
+   }
+  ],
+  "NGP Quintara": [
+   {
+    "site": "Main",
+    "address": "698 Maple Dr Ste 355, Fox Run, ID 68584"
+   }
+  ],
+  "Oberlin C Summit II DO PC": [
+   {
+    "site": "Main",
+    "address": "1428 Maple Dr Ste 335, Elkhorn, IN 98356"
+   }
+  ],
+  "Stillwater Highmark Jarvis USA": [
+   {
+    "site": "Birch Harbor",
+    "address": "1934 Lakeside Ave, Larkfield, UT 97087"
+   }
+  ],
+  "Ellery Zenith Auto Group": [
+   {
+    "site": "Main",
+    "address": "1002 Pioneer Pkwy, Silver Lake, ID 46621"
+   },
+   {
+    "site": "Ellery Zenith Motors",
+    "address": "4653 Commerce Way, Fox Run, ID 44122"
+   },
+   {
+    "site": "Nissan",
+    "address": "1641 Elm St Ste 225, Juniper Bend, ID 30096"
+   },
+   {
+    "site": "New Main Office",
+    "address": "2314 Mill Rd, Juniper Bend, ID 52773"
+   }
+  ],
+  "LM Dunmore Inc": [
+   {
+    "site": "Main",
+    "address": "540 Industrial Rd Ste 225, Maple Grove, ID 78984"
+   }
+  ],
+  "Weston's Inn": [
+   {
+    "site": "Main",
+    "address": "1905 Canyon View Dr, Lone Pine, UT 70806"
+   }
+  ],
+  "T and R Mechanical Contractors": [
+   {
+    "site": "Main",
+    "address": "313 Center St Ste 218, Owl Creek, UT 68759"
+   }
+  ],
+  "Linden": [
+   {
+    "site": "Main",
+    "address": "3072 Main St, Juniper Bend, TX 25625"
+   }
+  ],
+  "Prescott Whitcomb CPA's": [
+   {
+    "site": "Main",
+    "address": "422 Maple Dr, Owl Creek, TX 86440"
+   }
+  ],
+  "Vaughan Blythe Software": [
+   {
+    "site": "Main",
+    "address": "1600 Mill Rd Ste 362, Owl Creek, ID 33299"
+   }
+  ],
+  "Vaughan Iona Bakery": [
+   {
+    "site": "Main",
+    "address": "3689 Market St Ste 103, Millbrook, UT 93552"
+   }
+  ],
+  "Fenwick Diesel Performance": [
+   {
+    "site": "Main",
+    "address": "4893 Lakeside Ave, Juniper Bend, UT 14909"
+   }
+  ],
+  "Fenwick Dovetail and Associates": [
+   {
+    "site": "Main",
+    "address": "3030 Park Blvd Ste 204, Silver Lake, ID 15011"
+   }
+  ],
+  "Fenwick Bellwether and Associates": [
+   {
+    "site": "Main",
+    "address": "4920 Lakeside Ave, Juniper Bend, ID 11491"
+   }
+  ],
+  "Fenwick RV": [
+   {
+    "site": "Main",
+    "address": "2690 Industrial Rd, Copper Ridge, ID 91397"
+   }
+  ],
+  "Fenwick Pruitt Auto": [
+   {
+    "site": "Main",
+    "address": "2567 Center St Ste 353, Maple Grove, ID 73374"
+   },
+   {
+    "site": "Main",
+    "address": "528 Industrial Rd Ste 302, Lone Pine, ID 82107"
+   }
+  ],
+  "Fenwick Hollowell Mormont and Rossmore": [
+   {
+    "site": "Main",
+    "address": "1276 Canyon View Dr, Lone Pine, ID 31455"
+   },
+   {
+    "site": "Driggs",
+    "address": "3268 Lakeside Ave Ste 245, Lone Pine, ID 50317"
+   }
+  ],
+  "Tamarack Copperfield Truss": [
+   {
+    "site": "Main",
+    "address": "3432 Main St, Elkhorn, ID 56816"
+   }
+  ],
+  "Fieldstone Fitness": [
+   {
+    "site": "Main",
+    "address": "3402 Industrial Rd Ste 286, Lone Pine, UT 35847"
+   }
+  ],
+  "Quimby Grantham": [
+   {
+    "site": "Main",
+    "address": "3210 Lakeside Ave, Fairhaven, TX 66906"
+   }
+  ],
+  "Lumen Cobalt": [
+   {
+    "site": "Main",
+    "address": "1292 Industrial Rd Ste 146, Redstone, UT 85732"
+   }
+  ],
+  "DDK Accountants and Consultants, PLLC": [
+   {
+    "site": "Main",
+    "address": "2997 Elm St, Copper Ridge, TX 11944"
+   }
+  ],
+  "Stratton Rainier Partners": [
+   {
+    "site": "Main",
+    "address": "433 Ridge Rd Ste 303, Millbrook, MO 85086"
+   }
+  ],
+  "Langford Equity Partners, LLC": [
+   {
+    "site": "Main",
+    "address": "3047 Lakeside Ave, Copper Ridge, UT 55605"
+   }
+  ],
+  "ZZF Tech, LLC": [
+   {
+    "site": "Main",
+    "address": "2330 Oak Ave, Sage Flats, ID 18794"
+   }
+  ],
+  "Carver'yarrow Hartworth Services": [
+   {
+    "site": "Main",
+    "address": "901 Industrial Rd, Larkfield, UT 35865"
+   },
+   {
+    "site": "Desert Office",
+    "address": "1047 Business Loop, Sage Flats, UT 73273"
+   }
+  ],
+  "Jessup Business Law": [
+   {
+    "site": "Main",
+    "address": "2586 Main St, Lone Pine, UT 60842"
+   }
+  ],
+  "Marlowe Sutton Management": [
+   {
+    "site": "Main",
+    "address": "716 Mill Rd, Fox Run, ID 31007"
+   }
+  ],
+  "Oswin Dental Care": [
+   {
+    "site": "Main",
+    "address": "1829 Market St, Owl Creek, ID 35704"
+   }
+  ],
+  "Fernhill Electric Solutions": [
+   {
+    "site": "Main",
+    "address": "3884 Oak Ave, Fairhaven, ID 62395"
+   }
+  ],
+  "The Ledger Desk": [
+   {
+    "site": "Main",
+    "address": "4252 Oak Ave, Millbrook, UT 29590"
+   }
+  ],
+  "The Fenwick Group": [
+   {
+    "site": "Main",
+    "address": "2033 Lakeside Ave, Juniper Bend, ID 15386"
+   }
+  ],
+  "Hawthorne Kestrel Communications": [
+   {
+    "site": "Main",
+    "address": "4616 Business Loop, Fairhaven, TX 97542"
+   }
+  ],
+  "Overlook Technologies": [
+   {
+    "site": "Main",
+    "address": "2665 Center St, Hawk Ridge, UT 82096"
+   }
+  ],
+  "NNV Architects": [
+   {
+    "site": "Main",
+    "address": "2518 Canyon View Dr, Elkhorn, OR 42670"
+   }
+  ],
+  "Oakley Homes": [
+   {
+    "site": "Main",
+    "address": "3497 Industrial Rd, Hawk Ridge, UT 76005"
+   }
+  ],
+  "Carrow County Solid Waste": [
+   {
+    "site": "Main",
+    "address": "3600 Oak Ave Ste 350, Hawk Ridge, UT 40834"
+   },
+   {
+    "site": "Virgin",
+    "address": "3670 Pioneer Pkwy, Owl Creek, UT 70068"
+   },
+   {
+    "site": "Central",
+    "address": "1481 Pioneer Pkwy, Millbrook, UT 18797"
+   }
+  ],
+  "Merrick Zephyr Electric": [
+   {
+    "site": "Main",
+    "address": "1062 Park Blvd, Millbrook, ID 67929"
+   },
+   {
+    "site": "Primary",
+    "address": "4141 Ridge Rd, Fairhaven, ID 93419"
+   }
+  ],
+  "Wexford Inlet": [
+   {
+    "site": "Main",
+    "address": "1077 Center St, Pinecrest, UT 77040"
+   }
+  ],
+  "GFF Maplecrest Properties, LLC": [
+   {
+    "site": "Physical Address",
+    "address": "665 Main St, Sage Flats, ID 59527"
+   }
+  ],
+  "RHJW Greystone Mercantile Distillers": [
+   {
+    "site": "Main",
+    "address": "1125 Main St, Elkhorn, ID 24363"
+   }
+  ],
+  "Inglewood Financial Vistara": [
+   {
+    "site": "Main",
+    "address": "1596 Oak Ave, Hawk Ridge, TX 47733"
+   }
+  ]
+ },
+ "noAddress": [
+  "Tolland (Helpdesk)",
+  "F&T Kinsale-Redstone",
+  "GKG",
+  "Frost Lockhart",
+  "Garrick Ravenna Contractors",
+  "Family",
+  "Pebblebrook Window Cleaning",
+  "KJH",
+  "Quillon KPC Resource",
+  "The Kendrick Norwood Company",
+  "Forsythe Cafe"
+ ]
+}

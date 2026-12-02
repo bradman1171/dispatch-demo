@@ -1,0 +1,8 @@
+{
+  "_about": "Sorts ConnectWise agreement additions (products) into the three Company Services groups. Each rule is a case-insensitive pattern matched against the product identifier and description; first match wins. Anything unmatched shows under Other Services. Edit here as product names change.",
+  "groups": [
+    { "name": "Backup & Recovery", "patterns": ["backup", "datto", "veeam", "axcient", "recovery", "bcdr", "acronis", "cove"] },
+    { "name": "Security Services", "patterns": ["blackpoint", "barracuda", "edr", "mdr", "soc", "sentinel", "huntress", "security", "phish", "firewall", "dns filter", "antivirus", "\\bav\\b", "siem", "dark web"] },
+    { "name": "Microsoft Services", "patterns": ["microsoft", "m365", "o365", "office 365", "exchange", "entra", "intune", "azure", "teams", "sharepoint", "business premium", "business standard", "e3", "e5"] }
+  ]
+}

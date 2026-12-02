@@ -1,0 +1,31 @@
+# Escalate dialog (Teams Escalation Template): the company's escalation tech is offered, Senior Help Desk
+# can be everyone or one person, Copy Text builds the Teams message, Escalate moves and assigns.
+from playwright.sync_api import sync_playwright
+B='http://localhost:8099'
+with sync_playwright() as p:
+    b=p.chromium.launch(); c=b.new_context(viewport={'width':1440,'height':900}, permissions=['clipboard-read','clipboard-write']); pg=c.new_page()
+    errs=[]; pg.on('pageerror', lambda e: errs.append(str(e)[:300]))
+    pg.goto(B+'/#t=449234'); pg.wait_for_timeout(4000)
+    pg.click('#dEscalate'); pg.wait_for_timeout(2000)
+    print('dialog:', pg.locator('#infoTitle').inner_text(), '|', pg.locator('#escCo').inner_text().replace('\n',' '))
+    print('escalation tech options:', pg.locator('#escEsc option').all_inner_texts(), '|', pg.locator('#escEscHint').inner_text())
+    print('senior options:', pg.locator('#escSr option').all_inner_texts())
+    print('picked:', pg.evaluate("document.querySelector('input[name=escTo]:checked').value"), '| board:', pg.locator('#escBoard option:checked').inner_text())
+    pg.check('input[name=escTo][value=senior]'); pg.wait_for_timeout(200)
+    print('senior all → board:', pg.locator('#escBoard option:checked').inner_text(), '| assign disabled:', pg.is_disabled('#escAssign'))
+    pg.fill('#escIssue','VPN drops'); pg.fill('#escWork','Reinstalled client'); pg.fill('#escNext','Senior to check the firewall')
+    print('environment open:', pg.evaluate("document.querySelector('.esc-env').open")); pg.fill('#escPc','WKSTN-04')
+    pg.click('#escCopy'); pg.wait_for_timeout(500)
+    txt=pg.evaluate("navigator.clipboard.readText()")
+    print('copied:\n' + txt)
+    print('no filler:', 'N/A' not in txt and '───' not in txt)
+    pg.select_option('#escSr', label='Hayden Ralcrest'); pg.wait_for_timeout(200)
+    print('one senior → assign enabled & checked:', pg.is_enabled('#escAssign'), pg.is_checked('#escAssign'))
+    print('time matches the ticket form:', pg.input_value('#escStart') == pg.input_value('#teStart'), pg.input_value('#escStart'), pg.input_value('#teStart'))
+    pg.fill('#escStart','00:01'); pg.fill('#escEnd','00:30')
+    print('ticket form follows:', pg.input_value('#teStart'), pg.input_value('#teEnd'))
+    pg.click('#escGo'); pg.wait_for_timeout(2500)
+    print('toast:', pg.locator('#toast').inner_text())
+    t=pg.evaluate("fetch('/api/tickets/449234').then(r=>r.json()).then(t=>[t.board,(t.resources||[]).map(r=>r.member),t.notes.filter(n=>/Issue: VPN drops/.test(n.text)).length])")
+    print('ticket:', t)
+    print('errors:', errs[:3]); b.close()

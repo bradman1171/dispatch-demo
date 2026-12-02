@@ -1,0 +1,14 @@
+{
+  "name": "dispatch-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dispatch: a service desk dashboard and technician workspace for ConnectWise PSA (public demo with made-up data).",
+  "scripts": {
+    "setup": "npm --prefix api ci",
+    "demo": "node tests/server.js --demo",
+    "test": "npm --prefix api test && node tests/static.check.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

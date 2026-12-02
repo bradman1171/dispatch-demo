@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acme Dispatch</title>
+  <meta name="theme-color" content="#EEF0EE">
+  <meta name="apple-mobile-web-app-title" content="Dispatch">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials">
+  <script src="/theme.js?v=109"></script>
+  <link rel="stylesheet" href="/styles.css?v=109">
+</head>
+<body class="auth-pending">
+<div class="access-gate" id="accessGate" role="status"><div class="ag-card"><svg class="ag-logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M8.5 9.5h15a2 2 0 0 1 2 2v2.6a1.9 1.9 0 0 0 0 3.8v2.6a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2v-2.6a1.9 1.9 0 0 0 0-3.8v-2.6a2 2 0 0 1 2-2z" fill="var(--on-accent)"/><path d="M11.5 16h8M16.5 12.8l3.2 3.2-3.2 3.2" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><h1 id="agTitle">Checking Your Access</h1><p id="agText">One moment…</p><div class="ag-actions" id="agActions"></div></div></div>
+<div class="viz-root">
+  <nav class="sidenav" id="sidenav" aria-label="Boards">
+    <div class="sn-brand"><button type="button" class="sn-logo-btn" id="snHandle" aria-label="Collapse sidebar" aria-expanded="true"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M8.5 9.5h15a2 2 0 0 1 2 2v2.6a1.9 1.9 0 0 0 0 3.8v2.6a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2v-2.6a1.9 1.9 0 0 0 0-3.8v-2.6a2 2 0 0 1 2-2z" fill="#fff"/><path d="M11.5 16h8M16.5 12.8l3.2 3.2-3.2 3.2" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span><span class="brand-co">Acme</span> <b>Dispatch</b></span></div>
+    <div class="sn-list" id="sideQueues"></div>
+    <div class="sn-foot">
+      <button type="button" class="sn-item" id="sideTime" hidden></button>
+      <button type="button" class="sn-item" id="sideAdmin" data-tip="Admin" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 16.5h14M5.5 13.5V9M10 13.5V5M14.5 13.5v-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>Admin</span></button>
+      <button type="button" class="sn-item" id="sideSettings" data-tip="Preferences"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2.8v2M10 15.2v2M2.8 10h2M15.2 10h2M4.9 4.9l1.4 1.4M13.7 13.7l1.4 1.4M4.9 15.1l1.4-1.4M13.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Preferences</span></button>
+      <div class="sn-user"><div id="sideUserSlot"></div><button type="button" class="sn-uname" id="sideUserName"></button></div>
+    </div>
+  </nav>
+  <header class="topbar">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M8.5 9.5h15a2 2 0 0 1 2 2v2.6a1.9 1.9 0 0 0 0 3.8v2.6a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2v-2.6a1.9 1.9 0 0 0 0-3.8v-2.6a2 2 0 0 1 2-2z" fill="#fff"/><path d="M11.5 16h8M16.5 12.8l3.2 3.2-3.2 3.2" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>
+        <h1><span class="brand-co">Acme</span> Dispatch</h1>
+        <button type="button" class="sub sub-btn" id="refresh" title="Refresh now · updates on its own every 2 minutes"><span id="updated">Loading…</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10a6 6 0 1 1-1.8-4.3M16 3v3.5h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+
+    <button type="button" class="m-board" id="mBoardBtn" aria-haspopup="menu" title="Switch board"><span class="m-board-ico" id="mBoardIco" aria-hidden="true"></span><span id="mBoardName">Dispatch</span><svg class="m-caret" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 8l4.5 4.5L14.5 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="queue-wrap">
+      <b class="m-brand" id="mBrand">Acme Dispatch</b>
+      <div class="co-pick" id="coPick">
+        <button type="button" class="co-btn" id="coBtn" aria-haspopup="listbox" aria-expanded="false" title="Show only one company’s tickets">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 17V5.5l6-2.5v14M9.5 17V8l7 2.5V17M2 17h16M6 7.5v.01M6 10.5v.01M6 13.5v.01M12.5 12v.01M12.5 14.5v.01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span id="coLabel">All Companies</span>
+          <svg class="co-caret" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 8l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button type="button" class="co-clear" id="coClear" title="Show all companies" aria-label="Show all companies" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 6l8 8M14 6l-8 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+        <div class="co-pop" id="coPop" hidden>
+          <input id="coInput" type="search" placeholder="Search companies…" autocomplete="off" spellcheck="false" aria-label="Search companies" aria-controls="coList">
+          <div id="coList" class="co-list" role="listbox" aria-label="Companies"></div>
+        </div>
+      </div>
+      <button type="button" class="onsite-chip" id="onsiteChip" title="You’re onsite · only the Onsite board shows until you turn Onsite off"><span class="dot-live"></span>Onsite</button>
+      <nav class="queues" id="queues" aria-label="Queue"></nav>
+      <button id="defaultBtn" class="icon-btn star" type="button" title="Make this my default board" aria-pressed="false">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.8l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L2.8 8.1l5-.7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </button>
+      <details class="menu" id="boardsMenu">
+        <summary class="icon-btn" title="Show or hide boards" aria-label="Show or hide boards">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="7" cy="5" r="1.8" fill="var(--surface-1)" stroke="currentColor" stroke-width="1.5"/><circle cx="13" cy="10" r="1.8" fill="var(--surface-1)" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="15" r="1.8" fill="var(--surface-1)" stroke="currentColor" stroke-width="1.5"/></svg>
+        </summary>
+        <div class="menu-pop boards-pop">
+          <div class="boards-hint">Boards to show · saved to your profile</div>
+          <div class="boards-list" id="boardsQuick"></div>
+        </div>
+      </details>
+    </div>
+
+    <div class="controls">
+      <span class="sample-pill" id="samplePill" hidden title="Showing sample data until the ConnectWise API settings are added in Azure"><span class="dot-s"></span>Sample Data</span>
+      <button type="button" class="icon-btn m-search-btn" id="mSearchBtn" aria-label="Find a ticket"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <button id="mytimeBtn" class="toggle btn outline mytime-top" type="button" aria-pressed="false" aria-label="My Time" title="Your time entries and schedule · hold or right-click to log time up to now">
+        <svg viewBox="0 0 20 20" aria-hidden="true" class="ico"><rect x="3" y="4.5" width="14" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 8h14M7 3v3M13 3v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        My Time</button>
+      <button id="addTimeBtn" class="btn outline addtime-btn" type="button" aria-label="Add Time" title="Add time: breaks, proactive work and other internal codes, or time on a ticket">
+        <svg viewBox="0 0 20 20" aria-hidden="true" class="ico"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 6.5V10l2.5 1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Add Time</button>
+      <button id="newBtn" class="btn new-btn" type="button" aria-label="New" title="New ticket or note (N)">
+        <svg viewBox="0 0 20 20" aria-hidden="true" class="ico"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>New</button>
+      <div class="find" id="find" role="search">
+        <svg viewBox="0 0 20 20" aria-hidden="true" class="find-ico"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <input id="findInput" type="search" placeholder="Search open tickets" aria-label="Find a ticket by number, title or text" autocomplete="off" spellcheck="false"
+          role="combobox" aria-expanded="false" aria-controls="findList" aria-autocomplete="list">
+        <kbd class="find-kbd" aria-hidden="true">/</kbd>
+        <select class="find-scope" id="findScope" aria-label="Search in" hidden><option value="mine">My Tickets</option><option value="all">All Tickets</option></select>
+        <button type="button" class="find-closed" id="findClosed" aria-pressed="false" title="Also search closed tickets"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4" width="14" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 8v7a1.5 1.5 0 0 0 1.5 1.5h8A1.5 1.5 0 0 0 15.5 15V8M8 11.5h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Closed</span></button>
+        <div class="find-pop" id="findPop" hidden><div id="findList" role="listbox" aria-label="Matching tickets"></div></div>
+      </div>
+      <button id="adminBtn" class="toggle" type="button" aria-pressed="false" title="Admin: team time and billable %" hidden>
+        <svg viewBox="0 0 20 20" aria-hidden="true" class="ico"><path d="M3 16.5h14M5.5 13.5V9M10 13.5V5M14.5 13.5v-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        Admin</button>
+      <button id="theme" class="icon-btn" type="button" title="Theme: Auto" aria-label="Theme: Auto (follows your computer)">
+        <svg class="ico-auto" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 3.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg>
+        <svg class="ico-dark" viewBox="0 0 20 20" aria-hidden="true"><path d="M16 12.5A6.5 6.5 0 0 1 7.5 4a6.5 6.5 0 1 0 8.5 8.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <svg class="ico-light" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.3 4.3l1.4 1.4M14.3 14.3l1.4 1.4M4.3 15.7l1.4-1.4M14.3 5.7l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <details class="menu">
+        <summary class="avatar" id="avatar" title="Account">?</summary><span class="new-dot avatar-dot" id="avatarDot" hidden></span>
+        <div class="menu-pop">
+          <div id="user" class="menu-user"></div>
+          <div id="prefsNote" class="prefs-note"></div>
+          <button type="button" class="menu-item" id="settingsBtn">Preferences</button>
+          <button type="button" class="menu-item" id="tv">TV Mode (Full Screen)</button>
+          <button type="button" class="menu-item" id="adminMenuBtn" hidden>Admin Dashboard</button>
+          <button type="button" class="menu-item" id="whatsNewBtn">What’s New <span class="new-dot" id="newDot" hidden></span></button>
+          <button type="button" class="menu-item" id="shortcutsBtn">Keyboard Shortcuts <kbd>?</kbd></button>
+          <a href="/.auth/logout">Sign Out</a>
+        </div>
+      </details>
+    </div>
+  </header>
+  <nav class="m-bar" id="mBar" aria-label="Board, search and new ticket"><div class="m-bar-in" id="mBarIn"></div></nav>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <main>
+    <section class="page-head" id="pageHead" hidden>
+      <div class="ph-top"><div class="ph-title"><h1 id="phName"></h1><span class="hint" id="phNum"></span></div><div class="ph-right" id="phRight"></div></div>
+      <div class="ph-tiles" id="phTiles"></div>
+      <div class="ph-presence" id="phPresence" hidden aria-live="polite"></div>
+    </section>
+    <section class="card co-card" id="coCard" hidden aria-live="polite">
+      <header class="list-head">
+        <div><h2 id="coTitle">Company</h2><p class="hint" id="coSub"></p></div>
+        <div class="co-card-btns">
+          <button type="button" class="btn outline sm" id="coToggle" aria-expanded="true">Hide List</button>
+          <button type="button" class="btn sm" id="coAll">Show All Companies</button>
+        </div>
+      </header>
+      <div class="co-cols" id="coCols" hidden></div>
+      <div class="table-wrap" id="coListWrap"><table class="tickets mini co-table"><thead><tr><th>#</th><th>Summary</th><th>Board</th><th>Status</th><th>Contact</th><th>Assigned</th><th class="num">Resolve By</th></tr></thead><tbody id="coBody"></tbody></table></div>
+    </section>
+
+    <section class="kpis" id="kpis" aria-label="Key numbers"></section>
+
+    <button type="button" class="gb-toggle" id="gbToggle" hidden aria-expanded="false" aria-controls="gaugeBoard">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Onsite Gauges</span><span class="hint">Billed hours, past schedule, labor, late entries</span>
+    </button>
+    <section class="gauge-board" id="gaugeBoard" hidden aria-label="Gauges and charts">
+      <div class="gb-groups" id="gbGroups"></div>
+      <div class="gb-cards" id="gbCards"></div>
+      <section class="card list-card" id="gbDrill" hidden>
+        <header class="list-head">
+          <div><h2 id="gbDrillTitle">Tickets</h2><p class="hint">Click a ticket to open it.</p></div>
+          <button class="btn ghost" type="button" id="gbDrillClose">Close</button>
+        </header>
+        <div class="table-wrap">
+          <table class="tickets" id="gbDrillTable">
+            <thead><tr><th>#</th><th>Summary</th><th>Company</th><th>Board</th><th>Status</th><th>Tech</th><th>SLA</th><th class="num">Age</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <section class="card mine-card" id="mineView" hidden>
+      <div class="mine-bar">
+        <div class="mine-tabs" id="mineTabs" role="tablist" aria-label="Show"></div>
+        <div class="mine-tools">
+          <button class="link-btn" type="button" id="mineColsReset" hidden title="Put the columns back to their original order and widths">Reset Columns</button>
+          <select id="mineSort" aria-label="Sort">
+            <option value="sla">SLA Due Soonest</option>
+            <option value="age">Oldest First</option>
+            <option value="idle">Least Recently Touched</option>
+            <option value="board">Board</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="mineTable" class="tickets cols-custom mine-table">
+          <thead><tr></tr></thead>
+          <tbody id="mineBody"></tbody>
+        </table>
+      </div>
+      <footer class="mine-foot" id="mineFoot" hidden>
+        <span id="minePageInfo"></span>
+        <div class="mine-pager">
+          <button type="button" class="icon-btn" id="minePrev" aria-label="Previous page"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 5l-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button type="button" class="icon-btn" id="mineNext" aria-label="Next page"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </footer>
+    </section>
+
+    <section class="admin" id="admin" hidden aria-label="Admin">
+      <nav class="seg adm-tabs" id="admTabs" role="tablist" aria-label="Admin sections">
+        <button type="button" role="tab" data-pane="time" aria-pressed="true">Team Time</button>
+        <button type="button" role="tab" data-pane="techs" aria-pressed="false">Technicians</button>
+        <button type="button" role="tab" data-pane="users" aria-pressed="false">User Access</button>
+        <button type="button" role="tab" data-pane="companies" aria-pressed="false">Company Matching</button>
+        <button type="button" role="tab" data-pane="team" aria-pressed="false">Team Settings</button>
+        <button type="button" role="tab" data-pane="boards" aria-pressed="false">Boards</button>
+        <button type="button" role="tab" data-pane="conns" aria-pressed="false">Connections</button>
+      </nav>
+      <div class="adm-pane" id="admPaneTime">
+      <header class="card adm-head">
+        <div>
+          <h2 id="admTitle">Team Time</h2>
+          <p class="hint" id="admSub">Loading this week…</p>
+        </div>
+        <div class="mt-tools">
+          <button class="icon-btn" type="button" id="admPrev" aria-label="Previous week"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="btn outline" type="button" id="admThis">This Week</button>
+          <button class="icon-btn" type="button" id="admNext" aria-label="Next week"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </header>
+      <div class="adm-kpis" id="admKpis"></div>
+      <div class="adm-row">
+        <section class="card adm-chart-card">
+          <header class="list-head"><div><h2>Billable % by Tech</h2><p class="hint" id="admChartHint"></p></div></header>
+          <div id="admChart" class="adm-chart"></div>
+        </section>
+        <section class="card adm-side">
+          <h2>Team Billable %, Last 4 Weeks</h2>
+          <div id="admTrend" class="adm-trend"></div>
+          <h2>Billable Time by Day</h2>
+          <div id="admDaily" class="adm-daily"></div>
+        </section>
+      </div>
+      <section class="card">
+        <header class="list-head">
+          <div><h2>Techs</h2><p class="hint">Click a column to sort. Click a tech to see their time entries.</p></div>
+          <label class="check adm-all"><input type="checkbox" id="admAll"> <span id="admAllLabel">Show staff who aren’t techs</span></label>
+        </header>
+        <div class="table-wrap"><table class="tickets mini adm-table" id="admTable"></table></div>
+        <div id="admDrill" class="adm-drill" hidden></div>
+      </section>
+      <div class="adm-row two">
+        <section class="card"><h2>Billable Hours by Client</h2><p class="hint">Top clients this week</p><div id="admClients" class="adm-hbars"></div></section>
+        <section class="card"><h2>Where Non-Billable Time Goes</h2><p class="hint">By work type, this week</p><div id="admNonBill" class="adm-hbars"></div></section>
+      </div>
+      </div>
+      <div class="adm-pane" id="admPaneTechs" hidden><div id="admTechsSlot"></div></div>
+      <div class="adm-pane card" id="admPaneUsers" hidden><section class="set-sec">
+      <h3>User Access</h3>
+      <p class="hint">Only people on this list with Active status can open Dispatch. Add someone with their Acme email: they get a single-use link that expires, and must sign in with that Microsoft account and choose Confirm Access. <b>Technician</b> can work tickets. <b>Admin</b> can see this Admin screen and add users.</p>
+      <p class="hint adm-nodb" id="userNoDb" hidden>The database isn’t connected yet, so people added here are lost when the site restarts. The two starting accounts always come back.</p>
+      <p class="hint" id="userNameSync"></p>
+      <form class="inv-form" id="invForm" autocomplete="off">
+        <input id="invEmail" list="invMembers" placeholder="Name or email@acme.example" aria-label="Person to add" required>
+        <datalist id="invMembers"></datalist>
+        <label class="role-pill"><input type="checkbox" id="invTech" checked> Technician</label>
+        <label class="role-pill"><input type="checkbox" id="invAdmin"> Admin</label>
+        <button class="btn" type="submit" id="invSave">Add User</button>
+      </form>
+      <div class="inv-done" id="invDone" hidden></div>
+      <div id="userList" class="user-groups"></div>
+    </section></div>
+      <div class="adm-pane card" id="admPaneCompanies" hidden><section class="set-sec"><h3>Company Matching</h3><p class="hint" id="cmHint">Names from the routine visits workbook, pods, Hudu links and site addresses are matched to ConnectWise companies by ID when ConnectWise is syncing.</p><div id="cmList"><p class="hint">Loading…</p></div></section></div>
+      <div class="adm-pane card" id="admPaneTeam" hidden><form class="set-sec" id="setTeamForm" autocomplete="off">
+      <h3>Team Settings</h3>
+      <div class="set-row"><div><b>Billable Goal</b><span class="hint">Share of logged time (not counting PTO) that should be billable</span></div><span class="set-num"><input type="number" id="setGoal" min="1" max="100" step="1" required> %</span></div>
+      <div class="set-row"><div><b>Expected Hours per Work Day</b><span class="hint">Used for utilization and missing time</span></div><span class="set-num"><input type="number" id="setHours" min="1" max="12" step="0.25" required> h</span></div>
+      <h3 class="set-sub">Senior Help Desk Columns</h3>
+      <p class="hint">One column per person, showing the tickets assigned to them.</p>
+      <div id="seniorRows" class="senior-rows"></div>
+      <div class="note-row"><span class="hint" id="setTeamHint"></span><button class="btn" type="submit" id="setTeamSave">Save Team Settings</button></div>
+    </form></div>
+      <div class="adm-pane card" id="admPaneBoards" hidden><section class="set-sec" id="boardsAdmin">
+      <h3>Boards</h3>
+      <p class="hint">Rename boards, change which ConnectWise boards feed them and how they look, remove the ones you don’t use, or add new ones. Changes apply to everyone.</p>
+      <datalist id="cwBoardList"></datalist>
+      <div id="bdRows" class="bd-rows"></div>
+      <div class="note-row"><button type="button" class="btn ghost" id="bdAdd">+ Add a Board</button><span class="hint" id="bdHint"></span><button type="button" class="btn" id="bdSave">Save Boards</button></div>
+    </section></div>
+      <div class="adm-pane card" id="admPaneConns" hidden><section class="set-sec">
+      <h3>Connections</h3>
+      <p class="hint">Set in Azure › Static Web App › Settings › Environment variables.</p>
+      <ul class="conn-list" id="connList"></ul>
+    </section></div>
+    </section>
+
+    <section class="card mytime-card mt2" id="mytime" hidden>
+      <header class="mt2-head">
+        <div class="mt2-title"><h2 id="mtTitle">My Time</h2><p>See what you worked on and where your time went.</p></div>
+        <div class="mt2-seg" id="mtSeg" role="group" aria-label="View"><button type="button" data-v="1">Day</button><button type="button" data-v="3">3 Days</button><button type="button" data-v="7">Week</button></div>
+        <button class="btn primary mt2-add" type="button" id="mtAdd"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Add Time</button>
+      </header>
+      <div class="mt2-nav">
+        <button class="mt2-navbtn" type="button" id="mtPrev" aria-label="Earlier"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <span class="mt2-range" id="mtRangeLbl" aria-live="polite"></span>
+        <button class="mt2-navbtn" type="button" id="mtNext" aria-label="Later"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="btn outline sm mt2-today" type="button" id="mtToday" hidden>Today</button>
+        <span class="mt2-sp"></span>
+        <details class="menu mt2-filter" id="mtFilter">
+          <summary class="btn outline sm mt2-filterbtn" id="mtFilterBtn"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M6 10h8M8.5 15h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span id="mtFilterLbl">Filters</span><svg class="co-caret" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 8l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <div class="menu-pop mt2-filterpop" id="mtFilterPop"></div>
+        </details>
+      </div>
+      <div class="mt-top" id="mtTop"></div>
+      <div class="mt2-body" id="mtBody"></div>
+      <div class="mtc-pop mt2-pop" id="mtPop" role="dialog" hidden></div>
+    </section>
+
+    <section class="card incidents-card" id="incidents" hidden>
+      <header class="list-head">
+        <div>
+          <h2 id="incTitle">Open Incidents</h2>
+          <p class="hint" id="incSub">Open notices from Blackpoint and Barracuda Email Protection, newest first</p>
+          <div id="incSources" class="inc-sources"></div>
+        </div>
+        <div class="list-tools">
+          <div class="seg" id="incFilter" role="group" aria-label="Source">
+            <button type="button" data-s="" aria-pressed="true">All</button>
+            <button type="button" data-s="Blackpoint" aria-pressed="false">Blackpoint</button>
+            <button type="button" data-s="Barracuda" aria-pressed="false">Barracuda</button>
+          </div>
+          <label class="search">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <input id="incSearch" type="search" placeholder="Search incidents" autocomplete="off" aria-label="Search incidents">
+          </label>
+        </div>
+      </header>
+      <div id="incMissing"></div>
+      <div class="table-wrap">
+        <table id="incTable" class="tickets">
+          <thead><tr><th>Source</th><th>Client</th><th>What Happened</th><th>Details</th><th>Opened</th><th>Status</th><th>Ticket</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="team" id="team">
+      <header class="team-head">
+        <h2>Team</h2>
+        <p class="hint" id="teamNote">Billed hours, late time entries and SmileBack</p>
+      </header>
+      <div class="grid3">
+        <article class="card">
+          <header><h2>Billed Hours</h2><p class="hint">Billable hours · 7+ green, 6–7 yellow, under 6 red</p></header>
+          <div class="table-wrap"><table class="mini" id="billed">
+            <thead><tr><th>Member</th><th class="num">Today</th><th class="num">Yesterday</th><th class="num">5-Day Avg</th></tr></thead><tbody></tbody>
+          </table></div>
+        </article>
+        <article class="card">
+          <header><h2>Late Time Entries</h2><p class="hint" id="lateHint">Entered 5+ min after the work ended · this week (Sat–Fri)</p></header>
+          <div class="table-wrap"><table class="mini" id="late">
+            <thead><tr><th>Member</th><th class="num">Late</th><th class="num">Entries (7d)</th><th class="num">Late %</th></tr></thead><tbody></tbody>
+          </table></div>
+        </article>
+        <article class="card">
+          <header class="smile-head"><div><h2>SmileBack</h2><p class="hint">Smiles this week, by tech</p></div>
+            <div class="streak" id="streak"></div></header>
+          <div class="table-wrap"><table class="mini" id="csat">
+            <thead><tr><th>Tech</th><th class="num">Smiles 😀</th></tr></thead><tbody></tbody>
+          </table></div>
+          <h3 class="sub-h">Recent Positive Comments</h3>
+          <div id="comments" class="comments"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="board" id="board" hidden aria-live="polite"></section>
+
+    <button type="button" class="gb-toggle list-toggle" id="listToggle" hidden aria-expanded="false" aria-controls="list">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5l6 5-6 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span id="listToggleLabel">All Open Tickets</span><span class="hint" id="listToggleHint"></span>
+    </button>
+
+    <section class="card list-card" id="list">
+      <header class="list-head">
+        <div class="list-left">
+          <div class="seg views" id="views" role="group" aria-label="Show"></div>
+          <div class="seg pods-seg" id="pods" role="group" aria-label="Pod" hidden></div>
+        </div>
+        <div class="list-tools">
+          <label class="search">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <input id="search" type="search" placeholder="Filter this list" autocomplete="off" aria-label="Filter this list">
+          </label>
+          <select id="sort" aria-label="Sort">
+            <option value="due">Due Soonest</option>
+            <option value="age">Oldest First</option>
+            <option value="idle">Least Recently Touched</option>
+            <option value="priority">Priority</option>
+          </select>
+          <button class="link-btn" type="button" id="listColsReset" hidden title="Put the columns back to their original order and widths">Reset Columns</button>
+        </div>
+      </header>
+      <div id="chips" class="chips"></div>
+      <div class="table-wrap">
+        <table id="tickets" class="tickets cols-custom">
+          <thead><tr></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <button id="more" class="btn ghost more-btn" type="button" hidden>Show More</button>
+    </section>
+  </main>
+
+  <div id="scrim" class="scrim" hidden></div>
+  <aside id="drawer" class="drawer" aria-hidden="true" aria-labelledby="dTitle" role="dialog">
+    <header class="d-head">
+      <button class="d-back" id="dClose" type="button" aria-label="Back to tickets"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tickets</span></button>
+      <div class="d-head-r">
+        <span class="d-id" id="dId"></span>
+        <button class="btn outline sm chat-tkt-btn" id="dChat" type="button" hidden title="Open the live chat for this ticket"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4.5h12a1.5 1.5 0 0 1 1.5 1.5v7a1.5 1.5 0 0 1-1.5 1.5H9l-3.5 3v-3H4A1.5 1.5 0 0 1 2.5 13V6A1.5 1.5 0 0 1 4 4.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Chat</span></button>
+        <button class="btn outline sm esc-btn" id="dEscalate" type="button" hidden title="Escalate this ticket" aria-label="Escalate"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="6.5" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 16.5c.6-3 2.8-4.6 5.5-4.6 1.4 0 2.6.4 3.6 1.2M15.5 11v6M12.5 14h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Escalate</span></button>
+        <button class="btn outline sm hudu-btn" id="dHudu" type="button" title="Open this company in Hudu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4h5v12H4zM11 9h5v7h-5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M11 4h5v3h-5z" fill="currentColor"/></svg>Hudu</button>
+        <button class="icon-btn" id="dFull" type="button" aria-label="Open full screen" title="Open full screen" aria-pressed="false">
+          <svg class="i-expand" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3h5M17 8V3h-5M3 12v5h5M17 12v5h-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="i-shrink" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 3v5H3M12 3v5h5M8 17v-5H3M12 17v-5h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </header>
+    <div class="d-body" id="dBody"></div>
+    <footer class="d-foot" id="dFoot" hidden></footer>
+  </aside>
+
+  <!-- Log time for a gap (from My time) -->
+  <div id="qtScrim" class="scrim" hidden></div>
+  <form id="qt" class="modal" role="dialog" aria-labelledby="qtTitle" hidden autocomplete="off">
+    <header class="d-head">
+      <div><p class="d-id" id="qtWhen"></p><h2 id="qtTitle">Log Time</h2></div>
+      <button class="icon-btn x-close" id="qtClose" type="button" aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    </header>
+    <div class="modal-body">
+      <div class="seg qt-kind" role="group" aria-label="Time for"><button type="button" data-k="acme" aria-pressed="true">Internal Time</button><button type="button" data-k="ticket" aria-pressed="false">A Ticket</button></div>
+      <div class="qt-sym" id="qtSym">
+        <div class="qt-co"><span class="qt-co-badge">S</span><div><b>Internal Time</b><span class="hint">Internal · not billed</span></div><span class="qt-picked" id="qtPicked" hidden></span></div>
+        <div class="qt-codes" id="qtCodes" role="radiogroup" aria-label="Internal code"><span class="hint">Loading codes…</span></div>
+      </div>
+      <label class="qt-full qt-tk">Ticket<select id="qtTicket"><option value="">Loading your tickets…</option></select></label>
+      <div class="te-grid">
+        <label>Date<input type="date" id="qtDate" required></label>
+        <label>Start Time<input type="time" id="qtStart" required></label>
+        <label>End Time<span class="te-time"><input type="time" id="qtEnd" required><button type="button" class="btn sm" id="qtEndNow" title="Set end to now">Now</button></span></label>
+        <label>Hours<output id="qtHours">—</output></label>
+        <label class="span2 qt-tk">Work Type<select id="qtWorkType"></select></label>
+        <label class="qt-tk">Billable<select id="qtBillable"></select></label>
+      </div>
+      <div class="cl-chips qt-quick" id="qtQuick"><button type="button" class="cl-chip" data-min="15">15 min</button><button type="button" class="cl-chip" data-min="30">30 min</button><button type="button" class="cl-chip" data-min="60">1 hr</button><button type="button" class="cl-chip" data-min="120">2 hr</button></div>
+      <label class="te-notes">Notes<textarea id="qtNotes" placeholder="What did you do?" maxlength="8000"></textarea></label>
+      <label class="te-notes qt-tk">Next Steps<textarea id="qtNext" placeholder="What needs to happen next?" maxlength="8000"></textarea></label>
+      <div class="te-flags qt-tk" role="group" aria-label="Add notes to">
+        <span>Add notes to:</span>
+        <label class="check"><input type="checkbox" id="qtDiscussion"> Discussion</label>
+        <label class="check"><input type="checkbox" id="qtInternal" checked> Internal</label>
+        <label class="check"><input type="checkbox" id="qtResolution"> Resolution</label>
+      </div>
+      <div class="note-row">
+        <span class="hint" id="qtHint">Saved as a ConnectWise time entry for you.</span>
+        <span><button class="btn ghost" type="button" id="qtCancel">Cancel</button> <button class="btn" type="submit" id="qtSave">Save Time Entry</button></span>
+      </div>
+    </div>
+  </form>
+
+  <div class="scrim" id="schScrim" hidden></div>
+  <form id="sch" class="modal sch" role="dialog" aria-modal="true" aria-labelledby="schTitle" hidden autocomplete="off">
+    <header class="d-head">
+      <div><p class="d-id" id="schId"></p><h2 id="schTitle">Schedule</h2></div>
+      <button class="icon-btn x-close" id="schClose" type="button" aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    </header>
+    <div class="modal-body sch-body">
+      <div class="sch-for"><span class="sch-lbl">Schedule For</span>
+        <div class="seg" id="schFor" role="group" aria-label="Schedule for"><button type="button" data-for="me" aria-pressed="true">Me</button><button type="button" data-for="other" aria-pressed="false">Another Technician</button></div>
+      </div>
+      <div class="sch-pick" id="schPickWrap" hidden><input id="schPick" list="schPeople" placeholder="Search technicians" aria-label="Technician"><datalist id="schPeople"></datalist></div>
+      <p class="sch-resched" id="schResched" hidden></p>
+      <div class="sch-next" id="schNext" aria-live="polite"><span class="hint">Finding the next open time…</span></div>
+      <div class="sch-other" id="schOther" hidden>
+        <div class="sch-days" id="schDays" role="group" aria-label="Day"></div>
+        <div class="sch-grid">
+          <label>Date<input type="date" id="schDate"></label>
+          <label>Start<input type="time" id="schStart" step="900"></label>
+        </div>
+        <p class="hint" id="schOtherHint"></p>
+      </div>
+      <div class="sch-grid">
+        <label>Length<select id="schLen"><option value="30">30 min</option><option value="60" selected>1 hour</option><option value="90">1.5 hours</option><option value="120">2 hours</option><option value="240">4 hours</option><option value="480">8 hours</option></select></label>
+        <label>Where<select id="schWhere"></select></label>
+      </div>
+      <p class="te-err" id="schErr" role="alert"></p>
+      <div class="note-row sch-btns"><button class="btn outline" type="button" id="schOtherBtn">Other Time</button><button class="btn" type="submit" id="schSave">Schedule Me</button></div>
+    </div>
+  </form>
+  <div class="scrim" id="qkScrim" hidden></div>
+  <form id="qk" class="modal qk" role="dialog" aria-modal="true" aria-label="New ticket or note" hidden autocomplete="off">
+    <header class="d-head">
+      <div class="seg qk-tabs" role="tablist">
+        <button type="button" role="tab" data-tab="ticket" aria-pressed="true">New Ticket</button>
+        <button type="button" role="tab" data-tab="note" aria-pressed="false">Add Note / Time</button>
+      </div>
+      <button class="icon-btn x-close" id="qkClose" type="button" aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    </header>
+
+    <div class="modal-body qk-pane" id="qkTicket">
+      <div class="qk-grid">
+        <label class="span2">Company<input id="qkCompany" list="qkCompanies" placeholder="Start typing a client name" maxlength="80"><datalist id="qkCompanies"></datalist></label>
+        <label class="qk-contact">Contact<input id="qkContactName" autocomplete="off" placeholder="Pick a company first" disabled aria-autocomplete="list" aria-controls="qkContactList"><input type="hidden" id="qkContact"><div class="ac-list" id="qkContactList" role="listbox" hidden></div></label>
+        <label>Board<select id="qkBoard"><option value="">Loading…</option></select></label>
+        <label class="span2">Priority<select id="qkPriority"><option value="">Board Default</option></select></label>
+        <label class="span4">Summary<input id="qkSummary" maxlength="100" placeholder="Short description of the problem"><span class="qk-count" id="qkSumCount">0/100</span></label>
+      </div>
+      <div class="qk-notes-head"><label for="qkDesc">Description</label><select id="qkDescTpl" class="qk-tpl" aria-label="Insert a template"><option value="">Template…</option></select></div>
+      <textarea id="qkDesc" maxlength="8000" placeholder="What’s going on? Who’s affected? Anything already tried?"></textarea>
+      <label class="next-field">Next Steps <span class="req">required</span><textarea id="qkDescNext" rows="2" maxlength="1000" placeholder="What happens next, and who does it?"></textarea></label>
+      <div class="qk-opts">
+        <label class="check"><input type="checkbox" id="qkAssign"> Assign To Me</label>
+        <label class="check"><input type="checkbox" id="qkOpenAfter"> Open Ticket After Creation</label>
+        <label class="check qk-working"><input type="checkbox" id="qkWorking"> I’m Working on This</label>
+      </div>
+      <div class="note-row">
+        <span class="hint" id="qkTicketHint" role="status"></span>
+        <button class="btn" type="submit" id="qkCreate">Create Ticket</button>
+      </div>
+    </div>
+
+    <div class="modal-body qk-pane" id="qkNote" hidden>
+      <label class="qk-full">Ticket
+        <input id="qkFind" placeholder="Ticket #, title, company or contact" autocomplete="off">
+      </label>
+      <div class="qk-results" id="qkResults"></div>
+      <div class="qk-chosen" id="qkChosen" hidden></div>
+      <div class="qk-notes-head"><label for="qkText">Note</label><select id="qkNoteTpl" class="qk-tpl" aria-label="Insert a template"><option value="">Template…</option></select></div>
+      <textarea id="qkText" maxlength="8000" placeholder="What did you do or find?"></textarea>
+      <span class="hint tpl-tip" id="qkTplTip" hidden>Fill in each [blank]. Press Tab to jump to the next one.</span>
+      <label class="next-field">Next Steps <span class="req">required</span><textarea id="qkNext" rows="2" maxlength="1000" placeholder="What happens next, and who does it? (added at the bottom of the note)"></textarea></label>
+      <div class="te-row">
+        <div class="te-flags" role="group" aria-label="Add note to">
+          <span>Add to:</span>
+          <label class="check"><input type="checkbox" id="qkDiscussion"> Discussion</label>
+          <label class="check"><input type="checkbox" id="qkInternal" checked> Internal</label>
+          <label class="check"><input type="checkbox" id="qkResolution"> Resolution</label>
+        </div>
+        <label class="te-status">Ticket Status<select id="qkStatus" disabled><option value="">No Change</option></select></label>
+      </div>
+      <div class="qk-time">
+        <div class="qk-time-head">
+          <div><b>Time Entry</b><span class="hint" id="qkTimeHint">Log time on this ticket along with the note.</span></div>
+          <label class="switch" title="Add a time entry"><input type="checkbox" id="qkTime" aria-label="Add a time entry"><span></span></label>
+        </div>
+      <div class="te-grid" id="qkTimeFields" hidden>
+        <label>Date<input type="date" id="qkDate"></label>
+        <label>Start Time<span class="te-time"><input type="time" id="qkStart"><button type="button" class="link-btn" id="qkFromLast" title="Start when your last time entry ended">From Last</button></span></label>
+        <label>End Time<span class="te-time"><input type="time" id="qkEnd"><button type="button" class="btn sm" id="qkEndNow">Now</button></span></label>
+        <label class="span2">Work Type<select id="qkWorkType"></select></label>
+        <label>Billable<select id="qkBillable"></select></label>
+        <label>Deduct (hrs)<input type="number" id="qkDeduct" min="0" step="0.25" value="0"></label>
+        <label>Actual hrs<output id="qkHours">—</output></label>
+      </div>
+      </div>
+      <div class="note-row">
+        <span class="hint" id="qkNoteHint">Discussion and Resolution notes can be seen by the client.</span>
+        <button class="btn" type="submit" id="qkSave">Save Note</button>
+      </div>
+    </div>
+  </form>
+
+  <div class="scrim" id="infoScrim" hidden></div>
+<section class="info-modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoTitle" hidden>
+  <header><h2 id="infoTitle"></h2><button class="icon-btn x-close" type="button" id="infoClose" aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></header>
+  <div id="infoBody"></div>
+</section>
+<div class="scrim" id="setScrim" hidden></div>
+<section class="info-modal settings-modal" id="settings" role="dialog" aria-modal="true" aria-labelledby="setTitle" hidden>
+  <header><h2 id="setTitle">Preferences</h2><button class="icon-btn x-close" type="button" id="setClose" aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></header>
+  <nav class="seg set-tabs" id="setTabs" role="tablist">
+    <button type="button" role="tab" data-tab="appearance" aria-pressed="true">Appearance</button>
+    <button type="button" role="tab" data-tab="helpdesk" aria-pressed="false">Helpdesk</button>
+    <button type="button" role="tab" data-tab="onsite" aria-pressed="false">Onsite</button>
+    <button type="button" role="tab" data-tab="work" aria-pressed="false">Work Schedule</button>
+    <button type="button" role="tab" data-tab="account" aria-pressed="false">Account</button>
+  </nav>
+  <div class="set-pane" id="setMe">
+   <div class="set-group" data-group="appearance">
+    <div class="set-row top"><div><b>Theme</b><span class="hint">Saved to your profile. Working on This and Save and Go Back stay green in every theme.</span></div><div class="pal-grid" id="setPalette"></div></div>
+    <div class="set-row"><div><b>Mode</b><span class="hint">This device only</span></div>
+      <div class="seg" id="setTheme" role="group" aria-label="Mode"><button type="button" data-v="light">Light</button><button type="button" data-v="dark">Dark</button><button type="button" data-v="auto">Match My Computer</button></div></div>
+    <div class="set-row only-phone"><div><b>Phone Hand</b><span class="hint">Puts the bottom bar’s main buttons, the ticket footer and the chat tab on your thumb’s side.</span></div>
+      <div class="seg" id="setHand" role="group" aria-label="Phone hand"><button type="button" data-v="right">Right-Handed</button><button type="button" data-v="left">Left-Handed</button></div></div>
+    <div class="set-row"><div><b>Row Density</b><span class="hint">Compact fits more tickets on large monitors. Phones aren’t affected.</span></div>
+      <div class="seg" id="setDensity" role="group" aria-label="Row density"><button type="button" data-v="comfortable">Comfortable</button><button type="button" data-v="compact">Compact</button></div></div>
+    <div class="set-row"><div><b>My Working Ticket Bar</b><span class="hint">A slim bar with your own active ticket, its time and Open / Stop. Nobody else’s.</span></div><label class="switch"><input type="checkbox" id="setWorkBar"><span></span></label></div>
+    <div class="set-row"><div><b>Open Tickets in a Side Panel</b><span class="hint">Off: tickets open full screen. The expand button in a ticket switches just that ticket.</span></div><label class="switch"><input type="checkbox" id="setFull"><span></span></label></div>
+    <div class="set-row"><div><b>Restore Original Theme</b><span class="hint">Classic Teal, Match My Computer, Comfortable rows</span></div><button type="button" class="btn ghost sm" id="setRestore">Restore</button></div>
+   </div>
+   <div class="set-group" data-group="helpdesk" hidden>
+    <div class="set-row"><div><b>Default Board</b><span class="hint">Opens when you start Dispatch (same as the ☆ on the tabs).</span></div><select id="setDefault"></select></div>
+    <div class="set-row top"><div><b>Boards to Show</b><span class="hint">Uncheck boards you don’t use to hide their tabs.</span></div><div id="boardsList" class="set-boards boards-list"></div></div>
+    <div class="set-row"><div><b>Default Helpdesk Pod</b><span class="hint">Helpdesk opens on this pod. Switching pods on the board is just for that visit.</span></div><select id="setPod"></select></div>
+    <div class="set-row"><div><b>Note Templates</b><span class="hint">Team and personal templates, and your default</span></div><button type="button" class="btn outline sm" id="setTemplates">Manage…</button></div>
+   </div>
+   <div class="set-group" data-group="onsite" hidden>
+    <div class="set-row"><div><b>Default Onsite State</b><span class="hint">This Week’s Visits on the Onsite board opens on this state.</span></div><select id="setOnsiteState"></select></div>
+   </div>
+   <div class="set-group" data-group="work" hidden>
+    <section class="set-row top" id="setWork"><div><b>Work Schedule</b><span class="hint">Your time zone and hours. Next Open, Other Time and Onsite scheduling only suggest times inside your shift.</span></div>
+      <div class="ws-edit">
+        <label class="ws-tz">Time Zone<select id="setTz"></select></label>
+        <div class="ws-days" id="setDays"></div>
+        <div class="wsch-actions"><button type="button" class="btn ghost sm" id="setApplyWk">Apply to Weekdays</button><span class="hint" id="setWorkHint"></span></div>
+      </div>
+    </section>
+    <div class="set-row"><div><b>Pioneer Day</b><span class="hint">Utah employees get July 24; everyone else gets July 17 (company holiday policy). Used for holiday shading.</span></div>
+      <div class="seg" id="setPioneer" role="group" aria-label="Pioneer Day"><button type="button" data-v="utah">Utah · July 24</button><button type="button" data-v="other">Outside Utah · July 17</button></div></div>
+    <div class="set-row"><div><b>My Time Opens On</b></div>
+      <div class="seg" id="setMtDays" role="group" aria-label="My Time range"><button type="button" data-v="1">Day</button><button type="button" data-v="3">3 Days</button><button type="button" data-v="7">Week</button></div></div>
+   </div>
+   <div class="set-group" data-group="account" hidden>
+    <div class="set-row"><div><b>Signed In As</b><span class="hint" id="setWho"></span></div><a class="btn ghost sm" href="/.auth/logout">Sign Out</a></div>
+    <div class="set-row"><div><b>Desktop Alerts</b><span class="hint">When a ticket is assigned to me</span></div><label class="switch"><input type="checkbox" id="alertsMine"><span></span></label></div>
+   </div>
+    <p class="hint set-foot" id="setSaved">Saved to your profile as you change them.</p>
+  </div>
+</section>
+<div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <div id="toast" class="toast" role="status" hidden></div>
+</div>
+<script src="/app.js?v=109"></script>
+</body>
+</html>

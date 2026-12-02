@@ -1,0 +1,135 @@
+{
+  "_about": "Work queues, shown as tabs in this order. 'defaultQueue' is the tab Gauges opens on for anyone who hasn't starred their own default. Each queue's 'open next' list uses the same rules as the BrightGauge OPEN NEXT gauge (copied 2026-11-22): tickets on the queue's boards, not closed, not child tickets, not in one of the 'being worked / waiting' statuses below, sorted by minutes left to the resolution goal. 'leaderboard: true' adds the 'Most tickets closed this week' gauge (weeks start Sunday). 'pods: false' means pods (Green / Yellow / Blue) don't apply to that queue. 'layout': 'nextFirst' puts Open next at the top and All open tickets at the bottom; 'listFirst' puts the ticket list at the top. 'openNext: false' hides Open next on that tab. Board names must match ConnectWise exactly. The Incident Response queue ('type': 'incidents') doesn't use ConnectWise boards: it pulls open notices from the Blackpoint and Barracuda APIs, and 'ticketBoard' is the board new tickets created from an incident go on. 'widgets' picks the gauges shown under a ticket tab: 'helpdesk' = counts, workload, team gauges (billed hours, late entries, SmileBack, recent positive comments); 'onsite' = the BrightGauge Onsite board gauges; 'none' = tickets only. 'type': 'mine' is My tickets (only the signed-in tech's tickets). 'type': 'gauges' is a gauges-only board ('gauges': 'service' = BGS - Service Board). 'sla': false hides the SLA column on that tab (Onsite, Client Engineers). 'privateBoards': ConnectWise boards Gauges must never show or change (e.g. HR, Accounting); their tickets return 'not found' everywhere in Gauges. LAYOUTS (2026-11-24 redesign): 'layout' picks how a ticket tab looks: 'startNext' = Helpdesk (a Start next ticket button for your pod; due/past-due tickets from every pod show to all; when your pod is empty you get the other pods' tickets), 'people' = Senior Help Desk (one column per person in 'people', by who the ticket is assigned to; admins can change the people in Settings > Admin), 'mineAll' = Client Engineers (your tickets first, every ticket below, unscheduled tickets flagged with a Schedule button), 'onsite' = Onsite (on-site check-ins plus Onsite / Helpdesk / All lists). 'scheduleCheck: true' looks up each ticket's next schedule entry.",
+  "defaultQueue": "helpdesk",
+  "queues": [
+    {
+      "id": "mine",
+      "name": "My Tickets",
+      "type": "mine",
+      "pods": false,
+      "boards": []
+    },
+    {
+      "id": "onsite",
+      "name": "Onsite",
+      "boards": [
+        "Onsite"
+      ],
+      "pods": false,
+      "layout": "onsite",
+      "openNext": false,
+      "widgets": "onsite",
+      "sla": false,
+      "scheduleCheck": true
+    },
+    {
+      "id": "helpdesk",
+      "name": "Helpdesk",
+      "boards": [
+        "Helpdesk",
+        "Tolland (Help Desk)"
+      ],
+      "pods": true,
+      "leaderboard": true,
+      "layout": "startNext",
+      "widgets": "helpdesk"
+    },
+    {
+      "id": "senior",
+      "name": "Senior Help Desk",
+      "boards": [
+        "Senior Help Desk"
+      ],
+      "pods": true,
+      "layout": "people",
+      "widgets": "none",
+      "people": [
+        {
+          "name": "Della Blackholt",
+          "ids": [
+            "dblackholt"
+          ]
+        },
+        {
+          "name": "Vera Verton",
+          "ids": [
+            "vverton"
+          ]
+        },
+        {
+          "name": "Hayden Ralcrest",
+          "ids": [
+            "hralcrest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tier2",
+      "name": "Client Engineers",
+      "boards": [
+        "Tier 2 Reactive"
+      ],
+      "pods": false,
+      "layout": "mineAll",
+      "openNext": false,
+      "widgets": "none",
+      "sla": false,
+      "scheduleCheck": true
+    },
+    {
+      "id": "incident",
+      "name": "Incident Response",
+      "type": "incidents",
+      "sources": [
+        "Blackpoint",
+        "Barracuda"
+      ],
+      "pods": false,
+      "boards": [],
+      "ticketBoard": "Helpdesk",
+      "widgets": "none"
+    },
+    {
+      "id": "service",
+      "name": "Service Board",
+      "type": "gauges",
+      "gauges": "service",
+      "pods": false,
+      "boards": []
+    }
+  ],
+  "excludeStatuses": [
+    ">Closed",
+    "In Progress",
+    "In Progress (Email)",
+    "Needs Follow-Up - Previously Waiting",
+    "Scheduled (Due Date on Calendar)",
+    "Waiting Client Response (Emails User)",
+    "Waiting Client Response - 2 days",
+    "Waiting Client Response - 2 days (Email)",
+    "Waiting Client Response - 24 Hours (Email)",
+    "Waiting Client Response - 3 Days",
+    "Waiting Client Response - 3 Days (Email)",
+    "Waiting Client Response - 5 days",
+    "Waiting Client Response - 5 days (Email)",
+    "Waiting Client Response - Already Emailed",
+    "Waiting Client Response - Sends Email",
+    "Waiting Client Update",
+    "Waiting Response - Already Emailed",
+    "Waiting on Parts, Repair, or Vendor (Emails User)",
+    "Waiting on Repair or Vendor - Emails User",
+    "Waiting on Vendor or hardware- Emails User",
+    "Thread in Progress"
+  ],
+  "excludeTicketIds": [
+    307920
+  ],
+  "excludeSummaries": [
+    "My Cybersecurity Report \u0007 April Security Report for Oakmont Glenmore and Sparrow PLLC",
+    "donotreply \u0007 Elmstead Timberline on DESKTOP-FS1M6AF expiring 05/01/2026",
+    "donotreply \u0007 Server2022 Expiration Alert for T and R Mechanical Contractors",
+    "Construction Economy Outlook Spring 2026 Registration Closing Soon"
+  ],
+  "privateBoards": []
+}

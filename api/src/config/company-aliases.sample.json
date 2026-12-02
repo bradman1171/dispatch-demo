@@ -1,0 +1,8 @@
+{
+  "_about": "SAMPLE MODE ONLY: proposed matches for routine-visit names that differ from the company name, so the screens work before ConnectWise is connected. Live mode ignores this file; Admin › Company Matching asks instead.",
+  "aliases": [
+    { "name": "Ives Stillwater Dental", "companyName": "Ives Stillwater Dental Care" },
+    { "name": "Fenwick Bellwether and Associates Mallory", "companyName": "Fenwick Bellwether and Associates", "site": "Elkhorn" },
+    { "name": "Tolland", "companyName": "Tolland Therapeutics" }
+  ]
+}

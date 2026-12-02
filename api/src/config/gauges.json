@@ -1,0 +1,338 @@
+{
+  "_about": "Gauge definitions copied from BrightGauge (BGS - Service Board and Onsite, 2026-11-22). Board, status and member lists are the same as BrightGauge's filters; edit them here. Weeks run Sunday to Saturday.",
+  "lists": {
+    "waitingStatuses": [
+      "On Hold",
+      "Waiting Client Response",
+      "Waiting Client Response (email)",
+      "Waiting Client Update",
+      "Waiting parts/repair",
+      "Waiting parts/repair (email)",
+      "Waiting parts/repair - Emails User",
+      "Waiting Client Response - User Emailed",
+      "Waiting Client Response - Already Emailed"
+    ],
+    "serviceExclude": [
+      "0 Managed Service Alerts",
+      "Account Management",
+      "Client Success",
+      "In Escalation / Testing Board / WF",
+      "Internal Operations Requests",
+      "Leads",
+      "RMM Alerts",
+      "The Dalstead Test Board",
+      "Birchwooddunstan Serviceboard"
+    ],
+    "slaExclude": [
+      "0 Managed Service Alerts",
+      "Account Management",
+      "Tolland (Project)",
+      "Tolland (Project\\Onsite)",
+      "Leads",
+      "Proactive Services",
+      "RMM Alerts",
+      "Services Projects",
+      "Testing Board - Do Not Use",
+      "The Dalstead Test Board",
+      "Training Board -  Project",
+      "Intergalactic"
+    ],
+    "overdueExclude": [
+      "0 Managed Service Alerts",
+      "Tolland (Project)",
+      "Tolland (Project\\Onsite)",
+      "Automation",
+      "Client Success",
+      "Intergalactic",
+      "Leads",
+      "Pre-Project Board",
+      "Proactive Services",
+      "RMM Alerts",
+      "Services Projects",
+      "Testing Board - Do Not Use",
+      "The Dalstead Test Board",
+      "Training Board -  Project",
+      "Tier 2 Reactive"
+    ],
+    "todayExclude": [
+      "0 Managed Service Alerts",
+      "Account Management",
+      "Tolland (Project)",
+      "Tolland (Project\\Onsite)",
+      "Client Success",
+      "Intergalactic",
+      "Leads",
+      "Managed Client Agreements",
+      "No Contract $125/hr",
+      "Pre-Project Board",
+      "Proactive Services",
+      "RMM Alerts",
+      "Services Projects",
+      "Software Agreement $90/hr",
+      "Testing Board - Do Not Use",
+      "The Dalstead Test Board",
+      "Training Board -  Project",
+      "Automation"
+    ],
+    "todayExcludeStatuses": [
+      ">Closed",
+      "Completed",
+      "Coordination needed",
+      "Dell Purchase Requests",
+      "Escalate To Acme",
+      "On Hold",
+      "Open",
+      "Quote Sent",
+      "Scheduled",
+      "Scheduled (Email)",
+      "Scheduled (Due Date on Calendar)",
+      "Scheduled - User Notified",
+      "Tentatively Scheduled (No Email Sent)",
+      "Waiting Client Response",
+      "Waiting Client Response (Emails User)",
+      "Waiting Client Response (email)",
+      "Waiting Client Response - 2 days (Email)",
+      "Waiting Client Response - 24 Hours (Email)",
+      "Waiting Client Response - 3 Days (Email)",
+      "Waiting Client Response - 5 days (Email)",
+      "Waiting Client Response - Already Emailed",
+      "Waiting Client Response - User Emailed",
+      "Waiting Client Update",
+      "Waiting Response - Already Emailed",
+      "Waiting on Repair or Vendor - Emails User",
+      "Waiting parts/repair",
+      "Waiting parts/repair (email)",
+      "Waiting parts/repair - Emails User"
+    ],
+    "onTimeBoards": [
+      "Accounting Firms",
+      "Tolland (Help Desk)",
+      "Dental Office",
+      "Help Desk",
+      "Helpdesk",
+      "Live Help Desk",
+      "Managed Client Agreements",
+      "No Contract $125/hr",
+      "Onsite",
+      "Software Agreement $90/hr",
+      "Escalations"
+    ],
+    "openedClosedExclude": [
+      "0 Managed Service Alerts",
+      "Account Management",
+      "Tolland (Project)",
+      "Tolland (Project\\Onsite)",
+      "In Escalation / Testing Board / WF",
+      "Leads",
+      "Liongard Board",
+      "Proactive Services",
+      "The Dalstead Test Board",
+      "RMM Alerts"
+    ],
+    "killExclude": [
+      "0 Managed Service Alerts",
+      "Account Management",
+      "Tolland (Project)",
+      "Tolland (Project\\Onsite)",
+      "Automation",
+      "Leads",
+      "Liongard Board",
+      "No Contract $125/hr",
+      "RMM Alerts",
+      "Software Agreement $90/hr"
+    ],
+    "weekKillEnteredExclude": [
+      "0 Managed Service Alerts",
+      "Account Management",
+      "Tolland (Help Desk)",
+      "The Dalstead Test Board",
+      "Tolland (Project\\Onsite)",
+      "Liongard Board",
+      "Proactive Services"
+    ],
+    "weekKillResolvedExclude": [
+      "0 Managed Service Alerts",
+      "Tolland (Help Desk)",
+      "The Dalstead Test Board",
+      "Account Management"
+    ],
+    "urgentRmmExcludeStatuses": [
+      "Closed",
+      "On Hold",
+      "Resolved",
+      "Waiting Client Response",
+      "Waiting Client Response (email)",
+      "Waiting Client Update",
+      "Waiting parts/repair",
+      "Waiting parts/repair (email)",
+      "Onsite Requesting Assistance",
+      "Scheduled",
+      "Scheduled - Emails User",
+      "Scheduled - Routine Follow-up (no email)",
+      "Scheduled for Onsite - Sends Email",
+      "Scheduled for Work",
+      "Waiting Client Response - 2 days",
+      "Waiting Client Response - Already Emailed",
+      "Waiting Client Response - Sends Email",
+      "Waiting Response - Already Emailed",
+      "Waiting on Parts, Repair, or Vendor (Emails User)",
+      "Waiting on Repair or Vendor - Emails User",
+      "Waiting on User Response (email)"
+    ],
+    "helpdeskBoards": [
+      "Helpdesk",
+      "Live Help Desk",
+      "Managed Client Agreements",
+      "Software Agreement $90/hr",
+      "Tolland (Help Desk)"
+    ],
+    "rmmClosedStatuses": [
+      ">Cancelled",
+      ">Child Ticket",
+      ">Closed",
+      ">Closed (email)",
+      ">Closed - Notifies User",
+      ">Dropped",
+      ">Opportunity Created",
+      "Alert Closed",
+      "Closed",
+      "Closed - No Email",
+      "Closed - Notifies User",
+      "Resolved"
+    ],
+    "leaderboardBoards": [
+      "Tolland (Help Desk)",
+      "Helpdesk",
+      "Onsite",
+      "Proactive Services",
+      "Tier 2 Reactive"
+    ],
+    "leaderboardExcludeClosers": [
+      "ChatAssist",
+      "cralby",
+      "gbrookmont",
+      "BackupRadar",
+      "ServiceTreeAPI",
+      "SolarwindsMSP"
+    ],
+    "leaderboardExcludeStatuses": [
+      ">Cancelled",
+      ">Child Ticket",
+      ">Dropped",
+      ">Merged to Existing Ticket (email)",
+      ">Opportunity Created"
+    ],
+    "untouchedBoards": [
+      "Tolland (Help Desk)",
+      "Escalations",
+      "Helpdesk",
+      "Proactive Services",
+      "RMM Alerts",
+      "Tier 2 Reactive",
+      "Automation",
+      "Client Success",
+      "Onsite"
+    ],
+    "noDueDateBoards": [
+      "Proactive Services",
+      "Escalations",
+      "Tier 2 Reactive",
+      "Automation"
+    ],
+    "p1Boards": [
+      "Account Management",
+      "Tolland (Help Desk)",
+      "Tolland (Project\\Onsite)",
+      "Escalations",
+      "Helpdesk",
+      "Onsite",
+      "Proactive Services"
+    ],
+    "p2Boards": [
+      "2 Escalation\\Training",
+      "Accounting firms",
+      "Tolland (Help Desk)",
+      "Escalations",
+      "Helpdesk"
+    ],
+    "subtypeBoards": [
+      "Onsite",
+      "Escalations",
+      "Helpdesk"
+    ],
+    "skipSummaries": [
+      "Server Room Cleanup / Photo Refresh"
+    ]
+  },
+  "onsite": {
+    "board": "Onsite",
+    "excludeTicketIds": [
+      364729
+    ],
+    "billedMembers": [
+      "dblackholt",
+      "wcalcrest",
+      "vverton",
+      "sholworth",
+      "mstancrest"
+    ],
+    "lateMembers": [
+      "Della Blackholt",
+      "Orrin Pemson",
+      "Soren Pemwood",
+      "Vera Verton",
+      "Skyler Holworth",
+      "Jonah Merson",
+      "Marisol Stancrest"
+    ],
+    "accountabilityChargeCodes": [
+      "Accountability Hours",
+      "Proactive Improvements",
+      "Sales"
+    ],
+    "skipChargeCodes": [
+      "Bereavement",
+      "Holiday",
+      "Vacation \\ Sick \\ PTO",
+      "Personal Time (PTO)"
+    ]
+  },
+  "notIncluded": [
+    {
+      "title": "DEFCON",
+      "why": "uses ConnectWise configuration questions, not pulled in yet"
+    },
+    {
+      "title": "Security Questions",
+      "why": "uses ConnectWise configuration questions, not pulled in yet"
+    },
+    {
+      "title": "Total Projects / Projects untouched for 6+ days",
+      "why": "uses ConnectWise projects, not pulled in yet"
+    },
+    {
+      "title": "Hour Tracking Managed Agreements / Client $ per hour / Proactive Hour Tracking / 4 Month Avg profitability / Endpoints in agreement",
+      "why": "uses agreement additions and billing, not pulled in yet"
+    },
+    {
+      "title": "Inactive last 60 days",
+      "why": "uses RMM endpoint data, not in ConnectWise PSA"
+    },
+    {
+      "title": "% Solution already known",
+      "why": "custom ticket field, need its ConnectWise name"
+    },
+    {
+      "title": "individual availability",
+      "why": "needs member capacity data"
+    },
+    {
+      "title": "Positive Reaction Rate",
+      "why": "left out: SmileBack shows smiles only"
+    },
+    {
+      "title": "Most Recent Positive Comments",
+      "why": "shown on Helpdesk only"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "_about": "Team gauges, copied from BrightGauge Helpdesk Daily (2026-11-22): Helpdesk Billed Hours, Late Time Entry Tracking (>5 minutes), and the SmileBack gauges.",
+  "billedHours": {
+    "_about": "Billable hours per member: today, yesterday, and the last 7 days divided by 5 (BrightGauge's '5 work day avg'). Everyone with time entries shows except these ConnectWise member IDs. Colors: 7+ green, 6-7 yellow, under 6 red.",
+    "excludeMemberIds": [
+      "HBelstead",
+      "RTallwick",
+      "RTallwick1",
+      "Dispatch",
+      "Kverley",
+      "IWynlow",
+      "NFairworth",
+      "mmormore",
+      "lyardfield",
+      "cmarlow",
+      "bhalfield",
+      "awhitcrest",
+      "dashbrook",
+      "wstanford",
+      "gcorton",
+      "mstanfield",
+      "wcalcrest",
+      "rtallwick",
+      "nquenstead",
+      "gseldale",
+      "cralby",
+      "cwhitwood",
+      "dfenson",
+      "hkelridge",
+      "amerford",
+      "scalstead",
+      "gashdale",
+      "llindby",
+      "rpreswood",
+      "rthornmont",
+      "vkelstead",
+      "sholworth",
+      "sellford",
+      "gbrookmont",
+      "sashings",
+      "bgrimridge",
+      "pgrimworth",
+      "ymerworth",
+      "llangson",
+      "bquencrest",
+      "fellwick",
+      "bmorbrook",
+      "dwexwick",
+      "wpemmont",
+      "dwexstead",
+      "ycalford",
+      "dgrimmont",
+      "mellings",
+      "spemmore"
+    ],
+    "good": 7,
+    "ok": 6
+  },
+  "lateTimeEntries": {
+    "_about": "A time entry is late when it was entered more than lateMinutes after its end time. Late entries are counted week to date (Saturday to Friday); Late % = late entries / all entries in the last 168 hours. Holiday and PTO charge codes are skipped.",
+    "lateMinutes": 5,
+    "excludeMemberNames": [
+      "Harper Belstead",
+      "Elise Langmore",
+      "Vaughn Fairby",
+      "Vaughn Yardwood",
+      "Blake Halfield",
+      "Alaric Whitcrest",
+      "Dante Ashbrook",
+      "Gemma Corton",
+      "Milo Stanfield",
+      "Delia Fenson",
+      "Willa Lindholt",
+      "Hazel Kelridge",
+      "Ada Merford",
+      "Stellan Calstead",
+      "Vera Kelstead",
+      "Bram Quenfield",
+      "Leif Lindby",
+      "Rowan Preswood",
+      "Reese Thornmont",
+      "Silas Ashings",
+      "Parker Grimworth",
+      "Bianca Quencrest",
+      "Emerson Brookstead",
+      "Pascal Dalby",
+      "Nico Fairworth",
+      "Dorian Grimmont",
+      "Alma Ellings"
+    ],
+    "excludeChargeCodes": [
+      "Holiday",
+      "Vacation \\ Sick \\ PTO"
+    ]
+  },
+  "smileback": {
+    "_about": "Only smiles (positive reactions) are shown. Smile streak = days since the last negative reaction, ignoring these companies (same as BrightGauge). Smiles by tech = positive reactions seen this week (Saturday to Friday).",
+    "streakExcludeCompanies": [
+      "Dempsey Huxley Selwyn"
+    ],
+    "recentComments": 10
+  },
+  "closedLeaderboard": {
+    "_about": "'Most tickets closed this week' on Helpdesk: counts closed tickets by who closed them, weeks start Sunday 12:00 AM. Members in billedHours.excludeMemberIds are left out, plus these (e.g. automation or API accounts that close tickets).",
+    "excludeMemberIds": [
+      "zAdmin"
+    ]
+  },
+  "workday": {
+    "_about": "Work hours for the My time calendar: blank time inside these hours shows as a gap. days: 0 = Sunday ... 6 = Saturday.",
+    "start": "08:00",
+    "end": "17:00",
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "admin": {
+    "_about": "Admin dashboard (team time, billable %). admins: who can open it (the ADMIN_EMAILS app setting overrides this list). billableGoal: % of logged time that should be billable. hoursPerDay: expected hours per work day. Admins can change the goal and hours in Settings once the database is set up. Techs shown = everyone with time, minus billedHours.excludeMemberIds (admins can show everyone).",
+    "admins": [
+      "dblackholt@acme.example",
+      "dwexwick@acme.example"
+    ],
+    "billableGoal": 75,
+    "hoursPerDay": 8
+  }
+}

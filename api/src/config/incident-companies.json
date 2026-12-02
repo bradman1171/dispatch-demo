@@ -1,0 +1,4 @@
+{
+  "_about": "Links security tenants to ConnectWise companies for Incident Response. Key = \"<source>:<tenantId>\" (source is Blackpoint or Barracuda; the tenant id is shown on each incident in Dispatch). Value = { \"companyId\": <ConnectWise company id>, \"name\": \"optional label\" }. Without an entry, Dispatch links an incident only when exactly one active ConnectWise company has the tenant's exact name; otherwise it won't link or create a ticket (it never guesses).",
+  "map": {}
+}

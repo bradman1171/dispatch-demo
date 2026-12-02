@@ -1,0 +1,2234 @@
+{
+ "_about": "Escalation team per client, from the Teams Escalation Template spreadsheet (cw-escalation-proxy, Nov 30, 2026). Roles: Onsite, Primary Escalation, Secondary Escalation. username = ConnectWise member identifier. When ConnectWise is connected, the company's ConnectWise team (Company › Team) wins where it has an escalation role; this file fills the gaps.",
+ "seniorHelpDesk": [
+  {
+   "name": "Hayden Ralcrest",
+   "username": "hralcrest"
+  },
+  {
+   "name": "Della Blackholt",
+   "username": "dblackholt"
+  },
+  {
+   "name": "Vera Verton",
+   "username": "vverton"
+  }
+ ],
+ "companies": {
+  "Kilmer Tech": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Willowby Testing Services": {
+   "location": "Elkhorn, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Tolland": {
+   "location": "Sage Flats, IN",
+   "techs": [
+    {
+     "name": "Skyler Holworth",
+     "username": "sholworth",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Alcott Electric": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Keystone": {
+   "location": "Valemont, FL",
+   "techs": [
+    {
+     "name": "Rainer Tallwick",
+     "username": "rtallwick",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Astra / Falconer": {
+   "location": "Deer Hollow, VA",
+   "techs": [
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Dempsey Huxley Selwyn": {
+   "location": "Eastbrook, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Kingsford's Golf": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Northgate Cedarline Lodge": {
+   "location": "Quarry Hill, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Northgate cedarline Ski": {
+   "location": "Quarry Hill, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Vale Roofing": {
+   "location": "Timberline, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Vale Steel": {
+   "location": "Timberline, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Calder and Orwell Bayside": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Radley Corwin Construction": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "ZT Charitable": {
+   "location": "Lone Pine, UT",
+   "techs": [
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Vireo Nyland Financial": {
+   "location": "Zephyr Butte, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Corvid Eldridge": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Corvid Eastbrook RV": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Corvid Polaris Motor Co": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Corvid Ember Family Medicine": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Corvid Veterinary Clinic": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Halston Remington Kingsley": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Islington Yardley Group": {
+   "location": "Alder Springs, IN",
+   "techs": [
+    {
+     "name": "Skyler Holworth",
+     "username": "sholworth",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Keystone Build Solutions": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Birchwood Dunstan": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Summitline Capital": {
+   "location": "Pinecrest, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Lennox Dental": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Evergreen Source": {
+   "location": "Ashby, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Millbrook's Field Service": {
+   "location": "Dunmore Flats, UT",
+   "techs": [
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Rosewood Neville Inc": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Garrick Ravenna": {
+   "location": "Timberline, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Verdant Kerrigan": {
+   "location": "Clearwater Bend, AZ",
+   "techs": [
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Ellridge Services and Consulting": {
+   "location": "Jasper Flats",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Galloway Management": {
+   "location": "Larkfield, UT",
+   "techs": [
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Fairmont Larkspur": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Irving CPA": {
+   "location": "Fox Run, FL",
+   "techs": [
+    {
+     "name": "Rainer Tallwick",
+     "username": "rtallwick",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Ives Aspenridge Resort": {
+   "location": "West Fork, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Ives Stillwater Dental": {
+   "location": "Elkhorn, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Brightsmile Dentistry": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Hearth": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Abernathy Engineering": {
+   "location": "Sage Flats, IN",
+   "techs": [
+    {
+     "name": "Skyler Holworth",
+     "username": "sholworth",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Hearthstone Family Healthcare": {
+   "location": "Owl Creek, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Upland Insurance - Albion Cascade": {
+   "location": "Owl Creek, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Riverbend9's Communication": {
+   "location": "Willow Ford, UT",
+   "techs": [
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Jasperton Snacks": {
+   "location": "Thornton Springs, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Elmstead Timberline": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Easton Plateau RV Resort": {
+   "location": "Eastbrook, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Easton Alder Ostrander-Mercer": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Jadestone Connection": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "KL Management": {
+   "location": "Owl Creek, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Montclair Ironleaf": {
+   "location": "Larkfield, UT",
+   "techs": [
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Brandt International": {
+   "location": "New Haven Mills, NV",
+   "techs": [
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Nimbus Garrick Redfern": {
+   "location": "Maple Grove, UT",
+   "techs": [
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Bayside & Associates": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Upton' Ashgrove": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "XZG Express": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Greystone Nash Delmar District": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Greystone Nash Smiles": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Pryor MTC": {
+   "location": "Hollow Creek, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "International Wynford": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Lantern County Care & Goldcrest": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "R & R Enterprise": {
+   "location": "Timberline, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Thackeray Adventure Ranch": {
+   "location": "Redstone, UT",
+   "techs": [
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Harlow & Delancey Orthopedic": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "XLRT / Fernhill Electric": {
+   "location": "Timberline, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "XLRT/Merrick Aspenridge Electric": {
+   "location": "Timberline, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Fairbanks Dental": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Gilmore Ingram Prep Academy": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Valemont Lyndale": {
+   "location": "Owl Creek, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Bexley Meridian": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Tidewater Electric": {
+   "location": "Timberline, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Brisbane Thornbury": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Winslow Emberly": {
+   "location": "Upland, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Rosscrest Larkspur Solutions": {
+   "location": "Indian Paint, UT",
+   "techs": [
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Thistle PR": {
+   "location": "",
+   "techs": [
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Darrow Flooring Coverings": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Oakmont Glenmore & Sparrow": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Northcott Realty": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "ProLedger Accounting": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Prairie": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Underhill Accounting": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "NGP Quintara": {
+   "location": "Northgate, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "LM Dunmore": {
+   "location": "Bramblewood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Realty Ardent": {
+   "location": "Elkhorn, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Quillon Torrance Transit": {
+   "location": "Quail Run, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Joslin CPA": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Sterling Mosswood Ranch": {
+   "location": "Copper Ridge, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Stillwater Highmark Jarvis": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Ellery Zenith Auto": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Weston's Inn": {
+   "location": "Quail Run, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "T and R Mechanical": {
+   "location": "Owl Creek, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "DDK": {
+   "location": "Vista Point, TX",
+   "techs": [
+    {
+     "name": "Vera Verton",
+     "username": "vverton",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "ZZF Tech": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Linden": {
+   "location": "Vista Point, TX",
+   "techs": [
+    {
+     "name": "Vera Verton",
+     "username": "vverton",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Vaughan Iona Bakery": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Fenwick Auto Pruitt": {
+   "location": "Kingsbury, ID",
+   "techs": [
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Fenwick Diesel": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Fenwick Dovetail and Associates": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Fenwick Bellwether": {
+   "location": "Elkhorn, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Fenwick RV": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Fenwick Hollowell": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Stratton Corporate": {
+   "location": "Union Gap, MO",
+   "techs": [
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Quarry Torrance inn": {
+   "location": "Glenrock, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Carver'yarrow": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Oswin Dental Care": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Acme": {
+   "location": "Birch Harbor, UT",
+   "techs": [
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    }
+   ]
+  },
+  "The Ledger Desk": {
+   "location": "Ashby, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "The Fenwick Group": {
+   "location": "Ironwood, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Hawthorne Kestrel Communications": {
+   "location": "Silver Lake, TX",
+   "techs": [
+    {
+     "name": "Vera Verton",
+     "username": "vverton",
+     "role": "Onsite"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Overlook Technologies": {
+   "location": "Larkfield, UT",
+   "techs": [
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "GFF Maplecrest Properties": {
+   "location": "Elkhorn, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "RHJW Greystone": {
+   "location": "Yellow Pine, ID",
+   "techs": [
+    {
+     "name": "Della Blackholt",
+     "username": "dblackholt",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Carrow County Solid Waste": {
+   "location": "Pinecrest, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Zara Halmore",
+     "username": "zhalmore",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Wexford Inlet": {
+   "location": "Owl Creek, UT",
+   "techs": [
+    {
+     "name": "Marisol Stancrest",
+     "username": "mstancrest",
+     "role": "Onsite"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Linus Langson",
+     "username": "llangson",
+     "role": "Secondary Escalation"
+    }
+   ]
+  },
+  "Inglewood Financial": {
+   "location": "Granite Falls, TX",
+   "techs": [
+    {
+     "name": "Vera Verton",
+     "username": "vverton",
+     "role": "Onsite"
+    },
+    {
+     "name": "Cael Pemridge",
+     "username": "cpemridge",
+     "role": "Primary Escalation"
+    },
+    {
+     "name": "Alba Langbrook",
+     "username": "alangbrook",
+     "role": "Secondary Escalation"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "_about": "Acme holidays, from the the company holiday policy. fixed = month/day; nth = [month, nth, weekday] (nth -1 = last). Weekend rule: a holiday on Saturday is observed the Friday before, on Sunday the Monday after. Pioneer Day is July 24 for Utah employees and July 17 for employees outside Utah (each technician picks in Preferences › Work Schedule). Half days: Christmas Eve and New Year's Eve; when that day is a weekend or is itself the observed full holiday, the half day moves to the prior business day.",
+  "holidays": [
+    { "name": "New Year's Day", "fixed": [1, 1] },
+    { "name": "Memorial Day", "nth": [5, -1, 1] },
+    { "name": "Juneteenth", "fixed": [6, 19] },
+    { "name": "Independence Day", "fixed": [7, 4] },
+    { "name": "Pioneer Day", "fixed": [7, 24], "outsideUtah": [7, 17] },
+    { "name": "Labor Day", "nth": [9, 1, 1] },
+    { "name": "Thanksgiving Day", "nth": [11, 4, 4] },
+    { "name": "Day After Thanksgiving", "nth": [11, 4, 4], "plus": 1 },
+    { "name": "Christmas Day", "fixed": [12, 25] }
+  ],
+  "halfDays": [
+    { "name": "Christmas Eve", "fixed": [12, 24] },
+    { "name": "New Year's Eve", "fixed": [12, 31] }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+    "DEMO_MODE": "true",
+    "DEV_SKIP_AUTH": "true",
+    "DEV_USER_EMAIL": "dblackholt@acme.example",
+    "DEV_USER_FIRST_NAME": "Della",
+    "ALLOWED_DOMAINS": "acme.example",
+    "DASHBOARD_TZ": "America/Boise",
+    "ALLOW_TICKET_UPDATES": "true",
+    "DEV_SAMPLE_INCIDENTS": "true",
+    "CW_SITE": "",
+    "CW_WEB_URL": "",
+    "CW_COMPANY_ID": "",
+    "CW_PUBLIC_KEY": "",
+    "CW_PRIVATE_KEY": "",
+    "CW_CLIENT_ID": ""
+  }
+}

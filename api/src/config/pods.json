@@ -1,0 +1,167 @@
+{
+  "_about": "Help desk pods, named by color (Green / Yellow / Blue), from Acme_Client_Assignment_Dropdown.xlsx. 'lead' is the pod lead; 'code' is the T (team color) number on BrightGauge OPEN NEXT (1 Yellow, 2 Green, 3 Blue). Edit 'clients' when a client moves pods.",
+  "pods": [
+    {
+      "code": 2,
+      "name": "Green",
+      "lead": "Della",
+      "color": "green",
+      "cwTeam": "Connectwise #2",
+      "members": [
+        "Della",
+        "Valentina",
+        "Zeke"
+      ],
+      "supportLines": [
+        {
+          "account": "SupportPhone3",
+          "phone": "555-010-1001"
+        },
+        {
+          "account": "SupportPhone2",
+          "phone": "555-010-1002"
+        }
+      ]
+    },
+    {
+      "code": 1,
+      "name": "Yellow",
+      "lead": "Hayden",
+      "color": "yellow",
+      "cwTeam": "Connectwise #1",
+      "members": [
+        "Hayden",
+        "Fern",
+        "Marisol",
+        "Eden"
+      ],
+      "supportLines": [
+        {
+          "account": "SupportPhone6",
+          "phone": "555-010-1003"
+        },
+        {
+          "account": "supportphoneportage",
+          "phone": "555-010-1004"
+        }
+      ]
+    },
+    {
+      "code": 3,
+      "name": "Blue",
+      "lead": "Vera",
+      "color": "blue",
+      "cwTeam": "Connectwise #3",
+      "members": [
+        "Vera",
+        "Greta",
+        "Remy"
+      ],
+      "supportLines": [
+        {
+          "account": "SupportPhone4",
+          "phone": "555-010-1005"
+        },
+        {
+          "account": "supportphonedallas",
+          "phone": "555-010-1006"
+        }
+      ]
+    }
+  ],
+  "clients": {
+    "Kilmer Tech": "Blue",
+    "Clearbreath Health Network": "Yellow",
+    "Willowby Consulting Services": "Yellow",
+    "Halcyon Engineering & Design, Inc": "Blue",
+    "Ridgeview Heritage Charter School": "Blue",
+    "Tolland Therapeutics Inc": "Yellow",
+    "Alcott Electric": "Green",
+    "Keystone STX Services": "Yellow",
+    "Astra Counsel": "Blue",
+    "Dempsey Huxley Selwyn": "Blue",
+    "Kingsford's Golf Lounge": "Blue",
+    "Northgate Cedarline Lodge": "Blue",
+    "Northgate Cedarline Ski Resort": "Blue",
+    "Vale Roofing": "Blue",
+    "Calder & Orwell Bayside": "Blue",
+    "Vireo Nyland Financial": "Yellow",
+    "Corvid Eldridge Corporation": "Blue",
+    "Corvid Polaris Motor Company": "Blue",
+    "Corvid Ember Family Medicine": "Yellow",
+    "ZT Charitable": "Blue",
+    "Islington Westwind Group": "Yellow",
+    "Keystone Build Solutions Company": "Green",
+    "Birchwood Dunstan": "Green",
+    "Summitline Capital": "Blue",
+    "Lennox Dental": "Green",
+    "Evergreen Source": "Yellow",
+    "Indigo Pinnacle Construction, LLC": "Blue",
+    "Rosewood Neville Inc": "Blue",
+    "Garrick Ravenna General Contractors": "Green",
+    "Verdant kerrigan Association for Disabled Citizens Inc": "Yellow",
+    "Ellridge Services and Consulting": "Yellow",
+    "Fairmont Larkspur": "Green",
+    "Irving CPA": "Blue",
+    "Ives Aspenridge Resort": "Blue",
+    "Ives Stillwater Dental Care": "Green",
+    "Hearth": "Green",
+    "Abernathy FMH Engineering": "Yellow",
+    "Hearthstone Family Healthcare": "Yellow",
+    "RIVERBEND9s Communication": "Blue",
+    "Jasperton Snacks": "Green",
+    "Elmstead Timberline": "Blue",
+    "Jadestone Connection": "Blue",
+    "Montclair Ironleaf, LLC": "Blue",
+    "Bayside and Associates": "Blue",
+    "Upton Ashgrove": "Blue",
+    "Greystone Nash Smiles": "Green",
+    "Pryor MTC": "Yellow",
+    "XZG Express Inc": "Blue",
+    "Lantern County Care and Goldcrest": "Blue",
+    "R and R Enterprise Holdings": "Green",
+    "Harlow and Delancey Orthopedic Surgery": "Yellow",
+    "Fairbanks Dental": "Green",
+    "Bexley Meridian": "Blue",
+    "Ralford of Our Linddale Catholic School": "Yellow",
+    "Tidewater Electric": "Yellow",
+    "Brisbane Thornbury LLC": "Blue",
+    "Larkin Industrial Solutions": "Yellow",
+    "Winslow Emberly": "Yellow",
+    "Rosscrest Larkspur Solutions": "Blue",
+    "Thistle Public Relations": "Blue",
+    "Oakmont Glenmore and Sparrow PLLC": "Green",
+    "Prairie Associates": "Green",
+    "Underhill Accounting Inc": "Blue",
+    "Dunewood, Inc": "Green",
+    "Quillon Torrance Transit": "Blue",
+    "Joslin CPAs": "Blue",
+    "NGP Quintara": "Blue",
+    "Stillwater Highmark Jarvis USA": "Blue",
+    "Ellery Zenith Auto Group": "Green",
+    "LM Dunmore Inc": "Yellow",
+    "Vaughan Iona Bakery": "Blue",
+    "Fenwick Diesel Performance": "Blue",
+    "Fenwick Dovetail & Associates": "Green",
+    "Fenwick Bellwether and Associates": "Green",
+    "Fenwick RV": "Green",
+    "Fenwick Pruitt Auto": "Green",
+    "Fenwick Hollowell Mormont and Rossmore": "Green",
+    "DDK Accountants and Consultants, PLLC": "Blue",
+    "Stratton Capital Partners": "Yellow",
+    "ZZF Tech, LLC": "Green",
+    "Carver'yarrow Hartworth Services": "Blue",
+    "Marlowe Sutton Management": "Blue",
+    "Oswin Dental Care": "Green",
+    "Fernhill Electric": "Green",
+    "The Ledger Desk, LLC": "Blue",
+    "The Fenwick Group": "Green",
+    "Hawthorne Kestrel Strategic Communications": "Blue",
+    "Overlook Technologies": "Blue",
+    "Carrow County Solid Waste": "Blue",
+    "Merrick Zephyr Electric": "Green",
+    "Wexford Inlet": "Blue",
+    "GFF Maplecrest Properties, LLC": "Yellow",
+    "RHJW Greystone Mercantile Distillers": "Green"
+  }
+}

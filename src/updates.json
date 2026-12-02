@@ -1,0 +1,840 @@
+{
+  "_about": "What’s new in Dispatch, newest first. Add an entry here whenever a feature ships; everyone sees a dot on their avatar until they open What’s new.",
+  "updates": [
+    {
+      "id": 96,
+      "date": "2026-12-01",
+      "title": "Talk fixed on phones",
+      "items": [
+        "Talk (speech to text) no longer gets stuck on Starting… on iPhone: it now starts right when you tap.",
+        "If dictation still can’t start, tap Talk again to cancel; after a few seconds it stops by itself and says what to check."
+      ]
+    },
+    {
+      "id": 95,
+      "date": "2026-11-30",
+      "title": "Menus scroll, not the page behind",
+      "items": [
+        "On phones, swiping on the right-hand side of a long menu like Navigation now always scrolls the menu, never the board behind it, and keeps gliding like a normal scroll. Slide-to-pick on the left and middle is unchanged."
+      ]
+    },
+    {
+      "id": 94,
+      "date": "2026-11-30",
+      "title": "What’s New on your phone",
+      "items": [
+        "On phones, What’s New is in the Navigation menu (tap the board name at the bottom), next to Preferences. A red dot on the board button and the menu item shows when there’s something new."
+      ]
+    },
+    {
+      "id": 93,
+      "date": "2026-11-30",
+      "title": "Booked onsite visits on the calendar",
+      "items": [
+        "The onsite calendar (This Week’s Visits) now shows Scheduled Visits under the routine routes: every onsite visit booked on a ticket that day, with the time, tech, ticket and Directions.",
+        "When a ticket needs a second trip on another day, that visit shows on its day marked Return Visit.",
+        "The day tabs count booked visits too. Acme’s own tickets never show on the calendar.",
+        "Fixed: picking the state that was already selected left the calendar stuck loading.",
+        "On phones, the Discussion / Internal / Resolution / All filters on a ticket now fit their text, with even spacing inside each one.",
+        "Long phone menus like Navigation: swipe on the right-hand side for a normal scroll; slide from the middle or left to pick (mirrored when left-handed)."
+      ]
+    },
+    {
+      "id": 92,
+      "date": "2026-11-30",
+      "title": "Onsite suggestions for the day",
+      "items": [
+        "When you check in onsite (Where are you? / Choose next site), a Suggested for today section sits on top: today’s booked onsite visits near where you are first, then other sites in the same town or area, then today’s visits elsewhere.",
+        "Each suggested site shows why: Your visit today / Booked today, and Nearby with the town.",
+        "Once you’re checked in at a site, Also today near here lists the closest other sites with onsite tickets. Tap one for I’m Here or Maps."
+      ]
+    },
+    {
+      "id": 91,
+      "date": "2026-11-30",
+      "title": "Smoother sliding in phone menus",
+      "items": [
+        "No more press and hold: put a finger on a long menu like Navigation and slide, and it starts lighting items right away.",
+        "Slide toward the bottom of the menu and it scrolls down with you; slide toward the top and it scrolls up. The closer to the edge, the faster.",
+        "A quick flick still scrolls the list without picking anything."
+      ]
+    },
+    {
+      "id": 89,
+      "date": "2026-11-30",
+      "title": "Slide to pick in phone menus",
+      "items": [
+        "In pop-up menus on your phone, put a finger down and slide: the item under it lights up. Let go and a bar fills for 1.2 seconds, then it’s chosen; touch anywhere else to cancel. A tap still chooses straight away.",
+        "Long menus like Navigation still scroll with a normal swipe. Press and hold a moment, then slide to pick; hold near the top or bottom and it scrolls for you."
+      ]
+    },
+    {
+      "id": 84,
+      "date": "2026-11-30",
+      "title": "Six more themes",
+      "items": [
+        "Preferences › Appearance now has twelve theme pairs: new Pine Forest, Lagoon, Marigold, Rose, Indigo and Olive Grove, each with a light and a dark version. Every one was checked so text and buttons stay easy to read, and the tab icon and sign-in screen follow them too."
+      ]
+    },
+    {
+      "id": 81,
+      "date": "2026-11-30",
+      "title": "Swipe back closes the ticket",
+      "items": [
+        "Swipe back on your phone (or press Back) while a ticket is open and you return to the screen you opened it from, like the Where Are You? site list, instead of leaving it. Unsaved typing still asks first."
+      ]
+    },
+    {
+      "id": 80,
+      "date": "2026-11-30",
+      "title": "Hudu in one tab, Talk in Escalate, onsite site menu",
+      "items": [
+        "Hudu now opens in a regular browser tab. Click Hudu on another ticket and that same tab switches to the new company, so you never end up with a pile of Hudu tabs. Sign in to Hudu there once.",
+        "Escalate: Issue, Work Performed and Next Steps each have a Talk button, same as the ticket’s entry form.",
+        "Onsite on your phone: tap a company in Where Are You? or Choose Next Site for a quick menu: I’m Here or Maps (directions, and you’re marked en route). Tap a ticket to open just that ticket. The company name in the En Route bar opens the same menu.",
+        "The circle beside a company is now bigger than the circles beside its tickets."
+      ]
+    },
+    {
+      "id": 76,
+      "date": "2026-11-26",
+      "title": "Maps for site visits, Priority and Board dropdowns, Hudu links fixed",
+      "items": [
+        "Onsite: when you’re heading to a site, a new Maps button sits under Choose a different site. It opens Apple Maps on an iPhone or Google Maps on Android and on a computer, with directions to the site, and checks you in like I’m here. Companies with more than one site ask which one first.",
+        "Ticket Details: Priority and Board are now dropdowns, like in ConnectWise. Moving a ticket to another board asks first, and the status moves to the matching status on that board.",
+        "Hudu: every company in the Hudu list now opens its own Hudu page, including companies Hudu still knows by an older name (for example Brennan Holt → Draycott Sales Tax) and close spellings (RIVERBEND9s Communication, Garrick Ravenna General Contractors). The Hudu list now wins over any link pasted by hand."
+      ]
+    },
+    {
+      "id": 75,
+      "date": "2026-11-25",
+      "title": "New look: Console design, My Time calendar",
+      "items": [
+        "A calmer look across Dispatch, with the IBM Plex font and teal accents in both light and dark mode.",
+        "Full-screen tickets: a strip under the title shows company, contact (tap the number to call), assigned person, board and opened date. The Next step banner is slimmer, Activity reads as a log with colored edges, and the time entry form is tighter.",
+        "My Time › Day opens with your total for the day: entries, billable %, billable and non-billable time, and where your time went, grouped by ticket.",
+        "My Time now has a Calendar view next to List. Entries are placed by time, overlaps sit side by side, and crowded overlaps group into one block you tap to see every entry. Tap an empty half-hour to add time there. Your choice is remembered.",
+        "Add time: ticket time now asks for Next steps (ConnectWise needs them), just like a ticket’s own time entry."
+      ]
+    },
+    {
+      "id": 74,
+      "date": "2026-11-25",
+      "title": "Onsite controls stay at the bottom",
+      "items": [
+        "While you’re checked in on a phone, a bar above the bottom bar shows the site you’re at and how long you’ve been there, with Next site and Check out. It stays put on the Onsite board and when you open a ticket, so there’s no scrolling down to find them.",
+        "Check out takes two taps (“Tap to confirm”) so a stray tap doesn’t check you out. Next site from a ticket closes the ticket and opens the site picker. Tap the site name to go back to that site’s tickets.",
+        "While you’re heading to a site, the bar shows En route with I’m here and Check out."
+      ]
+    },
+    {
+      "id": 73,
+      "date": "2026-11-25",
+      "title": "Save & close closes the ticket",
+      "items": [
+        "In Note / time, “Save & close #…” now saves your entry and then closes the ticket by setting it to >Closed Resolved. If a board names its statuses differently, it uses the closest closed status. If you’ve already picked a closed status under Ticket status, it uses that one.",
+        "Closing the ticket turns off “Working on this.” You stay listed on the ticket, so it still shows who worked it.",
+        "On the desktop full-screen ticket, “Save to #… & back” is unchanged: it saves and goes back without closing the ticket."
+      ]
+    },
+    {
+      "id": 72,
+      "date": "2026-11-25",
+      "title": "Note / time fits your phone",
+      "items": [
+        "On a phone, the Note / time sheet now fits the screen. The close button, Template, Talk and all three save buttons are visible without sliding sideways. The long “Save to #… & close” label wraps onto two lines."
+      ]
+    },
+    {
+      "id": 71,
+      "date": "2026-11-25",
+      "title": "My Time, redesigned",
+      "items": [
+        "My Time opens on today in a simple Day view. A week list on the left shows each day’s total, and a table shows each entry’s time, ticket, company and duration. Tap an entry to see its details.",
+        "3 days shows three day columns side by side. Week shows one row per day with logged and billable time, number of entries, and what needs review.",
+        "Gaps and overlaps show up as one amber review row. Tap a gap to add time with the times already filled in, or tap an overlap to see the overlapping entries together.",
+        "Company and work hours are now in one Filters menu. Entries outside your work hours are marked “After hours”.",
+        "On a phone: a Mon–Sun day picker, full-width rows, and + Add time in the bottom bar."
+      ]
+    },
+    {
+      "id": 70,
+      "date": "2026-11-25",
+      "title": "Ticket tab bar stays put on iPhone",
+      "items": [
+        "The Activity · Details · Files bar now sits flush under the ticket header when you scroll on an iPhone, with no gap above it.",
+        "Updates now show up on your phone right away, without needing to clear Safari’s cache."
+      ]
+    },
+    {
+      "id": 69,
+      "date": "2026-11-25",
+      "title": "Helpdesk tickets start “Working on this” for you",
+      "items": [
+        "On the Helpdesk board, tapping Start next or opening a ticket now turns on 📍 Working on this for you, and checks you in to the Helpdesk if you weren’t. A ticket that’s already someone else’s is left alone.",
+        "On a phone, the Activity · Details · Files bar now sits right under the ticket header as you scroll, with no notes peeking out above it.",
+        "Files tab on a phone: Add photo and Attach file now sit side by side, the same size, under the Photos & files heading."
+      ]
+    },
+    {
+      "id": 68,
+      "date": "2026-11-25",
+      "title": "Phone screens stay centered",
+      "items": [
+        "On a phone, pages now only scroll up and down. They no longer slide left or right, so everything stays centered on screen.",
+        "Long Onsite ticket titles now end in “…” instead of running off the edge. Tabs and filter strips that swipe sideways still work as before."
+      ]
+    },
+    {
+      "id": 67,
+      "date": "2026-11-25",
+      "title": "Check in is always in reach on phones",
+      "items": [
+        "On the Onsite board on a phone, “Onsite now · Check in” now sits at the bottom of the screen, just above Onsite, Search and New, so you can check in without scrolling back to the top."
+      ]
+    },
+    {
+      "id": 66,
+      "date": "2026-11-25",
+      "title": "Internal codes organized, better on phones",
+      "items": [
+        "+ Add time › internal time groups the codes: Everyday (Work Break, Proactive Improvements, Meetings, Training, Travel, Onsite planning) open at the top, with Time off and Admin & internal folded below. Your last 3 codes show first under Recent.",
+        "Codes are tidy tiles with the extra words small underneath (Work Break · paid time). The one you pick shows next to internal time and in the title.",
+        "On a phone, Add time fills the screen with bigger fields, and Cancel and Save stay at the bottom while you scroll.",
+        "Ticket Activity on a phone: the tabs fit on one row, and calendar times in Resources show in full."
+      ]
+    },
+    {
+      "id": 65,
+      "date": "2026-11-25",
+      "title": "Photos and files in Activity",
+      "items": [
+        "Photos and attached documents now show in Activity on every tab, not just All. A file added with a note shows inside that note; one added on its own gets its own card.",
+        "Photos show as bigger thumbnails; click one to see it full size. PDFs and other files open or download from the card."
+      ]
+    },
+    {
+      "id": 64,
+      "date": "2026-11-25",
+      "title": "More menu no longer cut off",
+      "items": [
+        "On the full-screen ticket, More now opens below its button when there isn’t room above, so every option (Assign me, Close ticket…) can be seen and clicked."
+      ]
+    },
+    {
+      "id": 63,
+      "date": "2026-11-25",
+      "title": "Activity tabs match ConnectWise",
+      "items": [
+        "Activity tabs are now Discussion, Internal, Resolution and All, in the same order as ConnectWise, with the count next to each.",
+        "A note shows under every type it’s marked as, like in ConnectWise. Ticket created and added files show under All.",
+        "The tabs no longer show scroll arrows; they wrap on narrow screens."
+      ]
+    },
+    {
+      "id": 62,
+      "date": "2026-11-25",
+      "title": "New Activity look, easier contacts, My Time up top",
+      "items": [
+        "Activity on every ticket is now a timeline: Client reply, Note, Internal note (yellow), Time entry and Ticket created cards, with tabs for All, Notes, Client replies and System, and Newest or Oldest first.",
+        "Resources & meetings is at the top left of the full-screen ticket.",
+        "Change contact opens a search of everyone at the company. Type a name, email or phone number and click Use for this ticket.",
+        "Call and Mobile buttons show the number and only appear when ConnectWise has one.",
+        "The ticket number opens the ticket in ConnectWise PSA, and Hudu is a purple button next to Work on this.",
+        "My Time moved to the top right, next to Add time."
+      ]
+    },
+    {
+      "id": 61,
+      "date": "2026-11-25",
+      "title": "Safer saving and getting ready for live ConnectWise",
+      "items": [
+        "Your typing is kept: notes and next steps are saved in your browser as you type, come back after a reload or a failed save, and Back, Esc or opening another ticket asks before leaving.",
+        "Save buttons say which ticket they save to (for example “Save to #450144 & back”), and pressing Save twice can’t make two entries.",
+        "Start next only takes a ticket off Up next once it’s really assigned to you and In Progress. If only part of it works, it tells you which part.",
+        "Scheduling checks the tech’s whole calendar first (meetings, projects, other boards). If the time is taken you see what’s there and choose “Schedule anyway” or another time.",
+        "If ConnectWise is slow or down, the board says so and shows the last data it got. Sample tickets are labeled SAMPLE and their notes now read like the real problem.",
+        "Sorting by due time now matches the due time shown on each row, and pop-up windows keep keyboard focus inside them."
+      ]
+    },
+    {
+      "id": 60,
+      "date": "2026-11-25",
+      "title": "Talk button on the computer too",
+      "items": [
+        "The mic in note and next step boxes is now the same labeled “Talk” button you get on the phone, sitting in the bottom-right corner of the box instead of a small icon over the resize corner.",
+        "Click Talk, speak, then click again to stop. It shows “Listening… tap to stop” while it hears you, and the words are cleaned up when you stop."
+      ]
+    },
+    {
+      "id": 59,
+      "date": "2026-11-25",
+      "title": "My time: see every overlapping entry",
+      "items": [
+        "Overlapping entries on My time no longer collapse into one yellow block. Each entry shows side by side over a faint yellow band, so you can point at any of them for details or click to open it.",
+        "The small “N overlapping” tab on the band still opens the review for that overlap."
+      ]
+    },
+    {
+      "id": 58,
+      "date": "2026-11-25",
+      "title": "Drag to fill time, and a simpler contacts list",
+      "items": [
+        "Add entry day bar: drag across the bar to pick a Start and End. A band follows your mouse and shows the times, and they fill in when you let go. Clicking an empty spot still fills that gap.",
+        "Your entry now shows on the day bar as a green band, and the Start and End boxes flash when the bar fills them, so you can see it worked.",
+        "Ticket Details now shows only the ticket’s contact and the site approvers. Everyone else ConnectWise has for the company is folded under “Other people at …”. Open it to email someone else or change the ticket contact.",
+        "Until ConnectWise is connected, those other people are made-up examples, and the list says so."
+      ]
+    },
+    {
+      "id": 57,
+      "date": "2026-11-25",
+      "title": "New full-screen ticket workspace",
+      "items": [
+        "Full-screen tickets on a computer are now a workspace: ticket details on the left, the pinned Next step with Activity and Files in the middle, and Add entry docked on the right so you can read old notes while you type.",
+        "The top bar has the status (change it right there), priority and due time, plus Work on this, Schedule and More.",
+        "Add entry: Work notes → Next step → Start / End → where the note goes → Date, work type & billing → status → Save & back to tickets or Save & stay. Your draft stays while you look at Files or switch to Note only; Back asks before throwing away typing; a failed save keeps your draft and says why next to the buttons.",
+        "Save & back takes you back to the same place on the board (company, sort, page, scroll). From a link it goes to My tickets.",
+        "Helpdesk: Work on this takes the ticket off Up next. Save & back can take you off the ticket (on by default for Helpdesk tickets) so it goes back to the Helpdesk with the status you picked.",
+        "Hudu: all 172 company pages are built in, so the Hudu button opens the right page straight away.",
+        "Add time: the real internal codes from ConnectWise (Work Break, Proactive Improvements, Meetings, Training, Travel, Onsite planning…).",
+        "My time: point at an entry to see its details (company, time, ticket, status, hours, notes)."
+      ]
+    },
+    {
+      "id": 56,
+      "date": "2026-11-25",
+      "title": "New Onsite board, My time calendar, internal time, Hudu and approvers",
+      "items": [
+        "Onsite: when you’re not checked in, the board is the ticket table from the mockup: Overdue / Unscheduled / Unassigned / 7+ days filters, SLA due soonest, Next visit, page numbers. Check in is the blue button at the top; Back (or Esc) from Where are you? returns to the board.",
+        "My time: redesigned. One header (dates, Today, Add time), one row of totals, Day / 3 days / Work week / Week, and the grid shows exactly your work hours (View after-hours entries shows the rest). 3+ overlapping entries become one amber block; click it, a day, or Review issues to go through conflicts and gaps one at a time.",
+        "+ Add time (top bar): log internal time — Break, Lunch, Proactive Improvements, Training and the other internal codes — or time on a ticket. Also from any gap on the calendar.",
+        "Tickets: a Hudu button opens the company in Hudu (in one Hudu tab it reuses). Details now lists the site approvers (from Hudu, in order) and every contact with Email and Call buttons; Make contact changes the ticket’s contact; add or remove approvers there.",
+        "Scheduling someone on a ticket now replaces their earlier time on it, so old entries don’t pile up.",
+        "Tickets open full screen. Settings › Open tickets in a side panel switches that back.",
+        "Add note / time: Next steps is right under What did you do?. Point at the day bar to see every entry at that time; click or right-click an empty spot to fill the time.",
+        "The sidebar stays folded or open as you left it on this device (it no longer changes by itself)."
+      ]
+    },
+    {
+      "id": 55,
+      "date": "2026-11-25",
+      "title": "📍 Assign me on every ticket",
+      "items": [
+        "Every open ticket now has the 📍 button at the bottom. Assign me adds you to the ticket (if you aren’t on it already) and sets it to In Progress, which takes it off the board rotation. If you’re already on it, it says Start and just sets In Progress. Once done it shows Yours · In Progress.",
+        "Helpdesk tickets keep Work on this (it also shows the ticket next to your name on the Checked in row), and on a site visit tickets at that site keep Assign & start.",
+        "The note button reads Note / time when the pin is showing so nothing gets cut off."
+      ]
+    },
+    {
+      "id": 54,
+      "date": "2026-11-25",
+      "title": "New My tickets page, Working on this for Helpdesk",
+      "items": [
+        "My tickets: new layout. Tabs for All open, Overdue, Due today and 7+ days old with counts; SLA due column with a red clock when late; 25 per page. The top search bar has a My tickets / All tickets switch on this page.",
+        "My tickets: SLA due soonest now sorts properly (most late first).",
+        "Helpdesk tickets have the 📍 button too: tap Work on this to take it (assigns you, In Progress) and show it next to your name on the Checked in row. Tap again to stop. It checks you in to the Helpdesk if you weren’t. Start next ticket does the same when you’re checked in.",
+        "Theme is now per device, so your phone and computer no longer flip each other between light and dark.",
+        "Add note / time on phones: the top bar no longer lets the note heading and Template button slide over it."
+      ]
+    },
+    {
+      "id": 53,
+      "date": "2026-11-25",
+      "title": "Manage templates from a note",
+      "items": [
+        "Add note / time › Template › Manage templates… now opens on top of the note panel: you can scroll, check, edit and add templates without closing the note. Close it to go straight back to your note, with your Template list updated."
+      ]
+    },
+    {
+      "id": 52,
+      "date": "2026-11-25",
+      "title": "Two-tone pills for calls",
+      "items": [
+        "Helpdesk \"Checked in\" row: checked in to the Helpdesk and on a Teams call shows green, a slash, then red. Onsite and on a call shows orange, a slash, then red.",
+        "Not checked in to anything but on a Teams call: your name shows in a red pill. Not checked in and not on a call: you’re not in the row at all.",
+        "The sample shows each kind: Hayden (Helpdesk + call), Rosa (onsite + call) and Kim (call only)."
+      ]
+    },
+    {
+      "id": 51,
+      "date": "2026-11-25",
+      "title": "Photos and files in notes, Teams calls",
+      "items": [
+        "Ticket Activity: photos and files show inside the note they were added with, or as their own \"Added 2 photos\" entry. Tap a photo to view it; PDFs and text/log files open in a new tab; other documents download.",
+        "Files tab: tap a file to open it (or download it if it can’t be shown); the ↓ button always downloads.",
+        "Helpdesk \"Checked in\" row: anyone on a Microsoft Teams call turns red with a phone (\"on a call\"). Works once the Teams app settings are added (see the go-live checklist); the sample shows Hayden on a call."
+      ]
+    },
+    {
+      "id": 50,
+      "date": "2026-11-25",
+      "title": "Assigning fixed, quick time onsite, Needs scheduling",
+      "items": [
+        "Fixed: assigning (and other changes) could fail with \"Blocked: request from another site\". The safety check now trusts the browser’s own same-site signal.",
+        "Onsite: your active ticket shows its latest notes and next step, with a one-tap Add time (opens the ticket with the time entry ready) and All notes.",
+        "Client Engineers: Needs scheduling shows 2 tickets at a time (missed calendar slots, then past due, then not scheduled). Next open puts it in the first free spot after what’s already on your calendar that day. The card slides away and the next one pops in. Other time lets you pick.",
+        "A go-live checklist for connecting ConnectWise and the other API keys is in the repo (docs/GO-LIVE.md) and on GitHub."
+      ]
+    },
+    {
+      "id": 49,
+      "date": "2026-11-25",
+      "title": "Cleaner Choose next site, smoother menus",
+      "items": [
+        "Phone · Choose next site: the note and Assign & head there button sit in their own bar at the bottom (the menu bar steps aside), so nothing shows through or overlaps.",
+        "Phone: while you type, the bottom bars hide instead of floating over the keyboard.",
+        "Phone menus: scrolling a list is now fully smooth. Swipe the bar at the top to close, and it follows your finger and closes at the speed you flick."
+      ]
+    },
+    {
+      "id": 48,
+      "date": "2026-11-25",
+      "title": "No label on the sidebar logo",
+      "items": [
+        "Desktop: hovering the Dispatch logo no longer shows an \"Expand sidebar [\" label. Click the logo (or press [) to open or fold the sidebar."
+      ]
+    },
+    {
+      "id": 47,
+      "date": "2026-11-25",
+      "title": "Onsite visits, past scheduled tickets, smoother sidebar",
+      "items": [
+        "Onsite: check in once per site. The Onsite screen then lists every open ticket for that location, on every board. Your active ticket says Working on this, and tickets someone else has show who.",
+        "Assign & start takes the next unassigned ticket at the same site and makes it active. Your previous ticket stays open until you close it.",
+        "Choose next site → pick the ticket → Assign & head there: assigns it, ends this visit and shows En route. Tap I’m here when you arrive.",
+        "Check out ends the visit. Tapping a ticket title only opens it; only the labeled buttons change your assignment or location.",
+        "Helpdesk’s Checked in row shows where onsite techs are, or En route to … while they’re driving.",
+        "Client Engineers: a Past scheduled list shows tickets that were on your calendar in the last 2 weeks but are still open, with a one-tap Reschedule (later today, next work day, or pick a time).",
+        "Desktop: the sidebar opens and folds smoothly. The icons stay put while the labels fade, and the page moves with it.",
+        "Fixed: Push back on phones opened off screen."
+      ]
+    },
+    {
+      "id": 46,
+      "date": "2026-11-25",
+      "title": "Polish pass on phone and desktop",
+      "items": [
+        "New ticket: removed the \"Creates the ticket in ConnectWise\" line.",
+        "Close buttons (✕) at the top right of panels are bigger and easier to spot.",
+        "Phone Navigation: Service Board moved into the middle group with the other boards.",
+        "Phone: Save / Save & close in the note panel no longer slip under the bottom of the screen, and no text shows through below them.",
+        "Phone: the company search box, the count badge on Onsite, the pod chips, Incident Response and the schedule list’s ✕ all fit properly now.",
+        "Phone: messages pop up above the bottom bar instead of covering it.",
+        "My time: phones show 1 or 3 days (a week is too narrow); the billable % sits on its own line. Settings also has Work week.",
+        "Desktop: long ticket text ends with … so tables fit instead of cutting off the last column; search results line up under the search box, and the search clears after opening a ticket.",
+        "Behind the scenes: a ConnectWise hiccup can no longer lock someone out of making changes until a restart, and voice cleanup has a per-person limit."
+      ]
+    },
+    {
+      "id": 45,
+      "date": "2026-11-25",
+      "title": "Smoother sign-in after a break",
+      "items": [
+        "Coming back to Dispatch after a long break now takes you straight through Microsoft sign-in instead of an Azure \"401: Unauthorized\" page.",
+        "If a sign-in ever doesn’t finish, you’ll see a \"Sign In Again\" button instead of an error page."
+      ]
+    },
+    {
+      "id": 44,
+      "date": "2026-11-25",
+      "title": "New phone menu, search Closed tickets, who’s checked in",
+      "items": [
+        "Phone: the board button, search and + New sit in a bar at the bottom of the screen. The board button opens Navigation (Onsite is in the middle group with the other boards).",
+        "Phone: tap search and it opens over the company row, with a Closed square next to it.",
+        "Search looks at open tickets only. Press Closed (a button next to the search box on desktop) to search closed tickets too.",
+        "Phone: the company list now fits on the screen.",
+        "Ticket More menu: a compact list that hangs above the More button; tap anywhere else to close it.",
+        "Helpdesk board (desktop): a Checked in row under the tiles. Helpdesk techs show in green, onsite techs in orange with the company they’re at. Use Check in / Check out on the right.",
+        "Settings are shared between your phone and computer (until the database is connected they’re kept on the server for now, and each device keeps a backup).",
+        "Dictation asks for the microphone once instead of every time, and tapping to stop always stops. If you say Don’t Allow, the next tap asks again.",
+        "\"Sample data\" is plain text now, not a button."
+      ]
+    },
+    {
+      "id": 43,
+      "date": "2026-11-25",
+      "title": "Bigger swipe handle, default board on refresh",
+      "items": [
+        "Phone: every slide-up panel has a thick handle bar at the top that stays put while you scroll. Swipe it down to close.",
+        "Phone: more room under Save / Save & close so Safari’s address bar doesn’t cover them.",
+        "Desktop: the Dispatch logo spins once when the sidebar opens or folds (it no longer keeps spinning).",
+        "Desktop: the sidebar starts folded until you open it.",
+        "Opening or refreshing Dispatch always takes you to your default board."
+      ]
+    },
+    {
+      "id": 42,
+      "date": "2026-11-25",
+      "title": "Swipe down to close",
+      "items": [
+        "Phone: swipe any bottom menu down to close it (Boards, More, Push back…).",
+        "Add note / time and Close ticket panels close when you swipe the handle at the top, so typing and scrolling inside them stay safe.",
+        "The Boards menu always lists every board, even ones hidden from the tab row."
+      ]
+    },
+    {
+      "id": 41,
+      "date": "2026-11-25",
+      "title": "New phone header, bigger Talk button",
+      "items": [
+        "Phone: the board name sits at the top (\"Onsite ▾\"). Tap it to switch boards, or open My time, Settings and Sign out.",
+        "Phone: a search icon and + New sit beside it; All companies and Sample data share the next row.",
+        "Phone Onsite board: a compact \"Onsite now · Check in\" bar and three-line Open tickets rows.",
+        "While you’re onsite the board name is locked to Onsite with no dropdown, until you turn Onsite off.",
+        "\"On site\" now reads \"Onsite\" everywhere.",
+        "The speech-to-text button on phones is a larger Talk box that’s easier to tap.",
+        "The sidebar logo spins forward when the sidebar opens and backward when it folds.",
+        "Fixed the Helpdesk Start-next card running off the right edge on phones."
+      ]
+    },
+    {
+      "id": 40,
+      "date": "2026-11-25",
+      "title": "One scrollbar",
+      "items": [
+        "Full-screen tickets scroll as a whole, so scrolling anywhere on the screen moves the ticket.",
+        "My time scrolls with the page instead of inside its own box; the day names stay pinned at the top.",
+        "Fold or open the sidebar by clicking the Dispatch logo. It spins as it goes. The [ key still works."
+      ]
+    },
+    {
+      "id": 39,
+      "date": "2026-11-25",
+      "title": "New My time calendar, collapsible sidebar",
+      "items": [
+        "My time: ‹ date range ›, Add time, four numbers (Logged, Billable, Gaps, Overlap), Day / 3 days / Work week / Week.",
+        "Entries show the ticket title and times. Overlapping entries have an amber outline; missing time is pink with the times written in.",
+        "Click a day to review it on the right: overlapping entries (open one to fix it) and missing time with Add time buttons.",
+        "Hovering the calendar highlights the 30-minute block under your pointer; click to log it, or drag for a longer stretch.",
+        "Work hours default to 6 AM–6 PM. Pick yours in the Work hours menu (each person’s own, in their own time zone).",
+        "Wide screens: the sidebar folds into an icon rail with the round button on its edge (or the [ key).",
+        "Helpdesk: All pods can be picked to see every pod’s queue."
+      ]
+    },
+    {
+      "id": 38,
+      "date": "2026-11-25",
+      "title": "Quicker notes and time",
+      "items": [
+        "Add note / time opens as a panel: what you did first (mic and templates), then start → end with quick lengths (15 min to 2 hr), next steps with quick picks, who can see it, and big Save buttons.",
+        "Close ticket is under More. The way out of a ticket is now a clear ✕ Close button."
+      ]
+    },
+    {
+      "id": 37,
+      "date": "2026-11-24",
+      "title": "Close tickets in one step",
+      "items": [
+        "New ✓ Close button on every ticket: say what fixed it (or tap a quick reply, or use the mic), pick the closing status, and it’s done. It adds a Resolution note, closes the ticket and takes you back to your list.",
+        "Admin only shows for admins.",
+        "Your real name and initials show in the sidebar and account menu (from ConnectWise once it’s connected)."
+      ]
+    },
+    {
+      "id": 36,
+      "date": "2026-11-24",
+      "title": "Smoother tickets on phones",
+      "items": [
+        "The ticket view now fits above Safari’s address bar, so Add note / time and More are always visible.",
+        "Scrolling a ticket no longer moves the page behind it, and the tabs stay neatly at the top."
+      ]
+    },
+    {
+      "id": 35,
+      "date": "2026-11-24",
+      "title": "Template menu fix",
+      "items": [
+        "The note Template menu now opens on top of the boxes instead of under Next steps. On phones it slides up from the bottom; tap outside to close it.",
+        "Desktop: with a ticket open on the right, the top bar keeps its full width."
+      ]
+    },
+    {
+      "id": 34,
+      "date": "2026-11-24",
+      "title": "New desktop layout",
+      "items": [
+        "Wide screens: boards are in a sidebar on the left, with My time, Admin, Settings and your account at the bottom.",
+        "A slimmer top bar: company, search, a Sample data badge, and New ticket.",
+        "Each board starts with its name, how many tickets are open, and four numbers you can click (overdue, due today or unscheduled, unassigned, 7+ days old). Onsite shows who’s on site with a Check in button.",
+        "Tickets open docked on the right, next to the list, so you can keep working the list. Use full screen for more room."
+      ]
+    },
+    {
+      "id": 33,
+      "date": "2026-11-24",
+      "title": "New ticket view",
+      "items": [
+        "Tickets open in a cleaner view: ‹ Tickets to go back, the ticket number top right, then status, title, company and contact, who it’s assigned to and when it’s due.",
+        "Tap the status to change it. The Next step card sits right under the title.",
+        "Activity, Details and Files tabs. Activity shows who did what with time entries, internal notes and discussions marked.",
+        "Add note / time is always at the bottom, with More for assign, schedule, photos, files and status. While you’re on site, 📍 sits next to it.",
+        "Same view in the desktop side panel and full screen."
+      ]
+    },
+    {
+      "id": 32,
+      "date": "2026-11-24",
+      "title": "Friendlier on phones, and the mic fix",
+      "items": [
+        "Microphone: what you say now always goes into the box whose mic you tapped, and words no longer repeat on iPhone.",
+        "Phones: every ticket list shows two easy-to-read lines per ticket: number and title, then company, status and due time.",
+        "Bigger text and buttons, filter buttons that scroll instead of getting cut off, a wide search box, and no boxes inside boxes on Onsite.",
+        "My time opens on one day on phones; + New opens full screen."
+      ]
+    },
+    {
+      "id": 31,
+      "date": "2026-11-24",
+      "title": "Cleaner top on phones",
+      "items": [
+        "Phones: one row with search, + New, My time and your account; the company picker and boards sit right under it.",
+        "While you’re on site, the tabs are replaced by a green “On site” badge and a full-width company picker.",
+        "Ticket buttons take less room (three per row), and time boxes no longer spill past the edge on iPhone."
+      ]
+    },
+    {
+      "id": 30,
+      "date": "2026-11-24",
+      "title": "Attach files to tickets",
+      "items": [
+        "Tickets now have Photos & files: attach PDFs, Word and Excel files, logs, emails and more (15 MB each) with 📎 File or Attach file.",
+        "Files show with their type, size, date and who added them; tap one to download it. Photos still show as pictures.",
+        "Attachments are saved on the ticket in ConnectWise."
+      ]
+    },
+    {
+      "id": 29,
+      "date": "2026-11-24",
+      "title": "On site ticket sticks",
+      "items": [
+        "The ticket you pick while on site now stays picked, even if the server had an older copy of your check-in.",
+        "iPhone: tapping a search or text box no longer zooms the page in."
+      ]
+    },
+    {
+      "id": 28,
+      "date": "2026-11-24",
+      "title": "Onsite mode, My day, photos and talk-to-type",
+      "items": [
+        "Onsite: turning On site on shows only the Onsite board until you turn it off, then you’re back on your usual board.",
+        "“I’m on this ticket” assigns you, sets it to In Progress and shows a green pin. Tap again to unpin.",
+        "Save & close saves your note or time and backs out of the ticket (and unpins it).",
+        "Time entries start where your last one ended. Tap “Assigned to you” to take yourself off a ticket.",
+        "Helpdesk: Start next sets the ticket to In Progress, so it moves on for everyone right away.",
+        "Client Engineers: new My day board with what’s next, your calendar by day, Push back, and tickets that need a slot.",
+        "Photos on tickets: take or pick photos, tap to view full screen.",
+        "Microphone on note and next-steps boxes: talk instead of typing; punctuation and spelling are tidied.",
+        "New ticket: contact names fill in from the company’s directory, or type any name.",
+        "Admins can rename, remove, restore and add boards in Settings › Admin › Boards.",
+        "Phones: Settings fits the screen, bigger buttons, and Save stays at the bottom while you write."
+      ]
+    },
+    {
+      "id": 27,
+      "date": "2026-11-24",
+      "title": "Cleaner ticket notes",
+      "items": [
+        "Notes are now right under the ticket details, newest first, grouped by day, with each person’s initials.",
+        "Filter the notes: All, Messages, Internal or Time. Total time logged shows at the top.",
+        "Long notes fold to a few lines (Show more), and only the latest 6 show until you tap Show older notes.",
+        "The note form stays out of the way until you tap Add note or Note / time.",
+        "On phones the ticket panel now fits the screen."
+      ]
+    },
+    {
+      "id": 26,
+      "date": "2026-11-24",
+      "title": "Simpler Start next, and On site works",
+      "items": [
+        "Helpdesk: Skip is gone; Start next ticket always takes the next ticket in line.",
+        "Onsite: the On site switch works now, and your check-in stays on even if the server restarts."
+      ]
+    },
+    {
+      "id": 25,
+      "date": "2026-11-24",
+      "title": "Gauges is now Acme Dispatch",
+      "items": [
+        "New name and icon: Acme Dispatch (a ticket with a forward arrow).",
+        "On a phone you can add it to your home screen (Share › Add to Home Screen on iPhone, or Install app on Android) and it opens like an app.",
+        "Everyone’s users and roles, settings, preferences, templates and on-site check-ins will be saved in Azure Cosmos DB once it’s connected."
+      ]
+    },
+    {
+      "id": 24,
+      "date": "2026-11-24",
+      "title": "New layout for every board, Claude summaries, and Admin settings",
+      "items": [
+        "Helpdesk: one big Start next ticket button for your pod (it assigns the ticket to you and opens it). Your pod sees its own tickets, plus anything due within the hour or past due from any pod; if your pod is empty you get the other pods' tickets. Skip to see the next one; the full list folds away below.",
+        "Senior Help Desk: three columns, Della Blackholt, Vera Verton and Hayden Ralcrest, by who each ticket is assigned to (pod colors stay on the tickets).",
+        "Client Engineers: your tickets on top, every ticket below, and a Calendar column. Anything not scheduled shows 'Not scheduled · Schedule': one tap picks a day, time and length.",
+        "Onsite: turn on 'On site' and everyone sees the company and ticket you’re on. Switch tickets as you go (saving a note or time does it too); they build up until you turn it off. Big Find, New ticket and My tickets buttons for phones.",
+        "Tickets open with a summary at the top: Claude’s summary and suggested next steps (once the Anthropic key is added), plus the tech’s latest next steps. One row of actions: Assign me, Schedule, Note / time, I’m on this ticket.",
+        "Next steps is now required on every note, time entry and new ticket; it’s added at the bottom of the note in ConnectWise.",
+        "Settings › Admin: invite people (Acme Microsoft sign-in), give them Technician and/or Admin, turn on invite only, set the team goal and Senior Help Desk people, and see which connections are set up. My settings has your Helpdesk pod.",
+        "Works on phones: compact top bar, scrolling board tabs, full-screen ticket view."
+      ]
+    },
+    {
+      "id": 23,
+      "date": "2026-11-24",
+      "title": "A simpler, cleaner Gauges",
+      "items": [
+        "Each board is now one ticket list. Switch between Open next, All open, Past due and Due today with the buttons above it (counts included); pod buttons sit next to them. Five columns: Ticket, Company, Status, Assigned, Due.",
+        "Team numbers (billed hours, late time entries, SmileBack) moved to Service Board, which is trimmed to the 8 numbers and 4 charts that matter most.",
+        "Onsite shows its three lists (Onsite, Helpdesk, All); the Onsite gauges fold away under one button.",
+        "The ticket panel is shorter: board, priority and age sit under the title, and the client’s other tickets fold away (possible duplicates still show).",
+        "Quieter top bar: click 'Updated' to refresh; TV mode is in the account menu. Incident Response counts are in its source buttons; Admin shows 4 headline numbers."
+      ]
+    },
+    {
+      "id": 22,
+      "date": "2026-11-24",
+      "title": "Company filter",
+      "items": [
+        "New company picker at the top left (or press C): search for a company to see all its open tickets on every board at the top of the page, and the lists below (Open next, All open tickets, My tickets, Incident Response) show only that company. Press × or Show all companies to go back to everything; Gauges always opens on All companies.",
+        "On the Onsite tab you now see three lists side by side: Onsite tickets on the left, Helpdesk tickets in the middle, and all open tickets on the right. With All companies it’s everyone’s tickets; pick a company and all three show just that site.",
+        "Reloading the page keeps the company you picked and the tab you were on (until you clear it or open Gauges fresh)."
+      ]
+    },
+    {
+      "id": 21,
+      "date": "2026-11-24",
+      "title": "+ New: quick tickets and notes",
+      "items": [
+        "Press the + New button (or N) to create a ticket without leaving Gauges: pick the company and contact, board, priority, summary and description (note templates work here too). It’s assigned to you and opens right away unless you uncheck those.",
+        "The Add note tab (Shift+N) adds a note to any ticket: search by number or text, or pick from your open tickets. Choose Discussion / Internal / Resolution, change the status, and optionally log time with it. With a ticket open, N goes straight to adding a note to it. Ctrl+Enter saves.",
+        "Add note / time: turn on Time entry to log time with the note (or on its own, no note needed). Pick the date, start and end (From last / Now), work type, billable and deduct. Gauges remembers whether you had Time entry on."
+      ]
+    },
+    {
+      "id": 20,
+      "date": "2026-11-24",
+      "title": "Dark mode and board buttons are back",
+      "items": [
+        "The theme button is back in the top bar (next to refresh): click it to go Auto → Dark → Light. It’s still in Settings too.",
+        "The ☰ button next to the ☆ is back too: check or uncheck boards to show or hide their tabs. It closes when you click away, and it’s still in Settings."
+      ]
+    },
+    {
+      "id": 19,
+      "date": "2026-11-24",
+      "title": "Choose who’s an admin",
+      "items": [
+        "Admins can now add other admins in Settings › Team: pick someone from the ConnectWise member list (or type their email) and press Add admin. Added admins can be removed with the ×; the main admins (Della and R Langson) always stay."
+      ]
+    },
+    {
+      "id": 18,
+      "date": "2026-11-24",
+      "title": "Settings, and an Admin dashboard",
+      "items": [
+        "New Settings (account menu, or press ,): theme, default board, which boards show, how My time opens, full screen tickets, desktop alerts and note templates, all in one place. The theme and show/hide boards buttons moved here to tidy up the top bar.",
+        "Admins get an Admin button with the whole team’s time for any week: billable % against the 75% goal, billable and logged hours, utilization, missing time, late and overlapping entries, PTO, a 4-week trend, time by day, top clients and where non-billable time goes. Click a tech to see their time entries.",
+        "Admins can change the billable goal and expected hours per day under Settings › Team.",
+        "Menus (account, Template and others) now close when you click anywhere outside them, or press Esc."
+      ]
+    },
+    {
+      "id": 17,
+      "date": "2026-11-24",
+      "title": "Overlapping time entries on My time",
+      "items": [
+        "Time entries that overlap now sit side by side on the My time calendar instead of on top of each other, with a red edge so they stand out. Hover one to see which entries it overlaps and by how much.",
+        "Each day shows how much time overlaps, and an Overlapping time total appears above the calendar when there is any."
+      ]
+    },
+    {
+      "id": 16,
+      "date": "2026-11-24",
+      "title": "Find any ticket",
+      "items": [
+        "New search box at the top of every board: type a ticket number to jump straight to it, or search by title, company, contact or text in the ticket. It searches every board, open and closed tickets alike. Press / to jump to it, then use the arrow keys and Enter.",
+        "Fixed: tickets opened from My tickets sometimes showed \"Could not load ticket\"."
+      ]
+    },
+    {
+      "id": 15,
+      "date": "2026-11-23",
+      "title": "Default and personal note templates",
+      "items": [
+        "Pick a default template in Manage templates and it fills the notes box whenever you open a ticket. The team default starts as None; your own choice (a template, None, or the team default) is saved to your profile.",
+        "Make templates just for you (up to 10) alongside the team’s shared ones, and mark any of them as your default."
+      ]
+    },
+    {
+      "id": 14,
+      "date": "2026-11-23",
+      "title": "Full screen tickets",
+      "items": [
+        "Use the expand button at the top right of the ticket panel to open the ticket full screen inside Gauges (details on the left, time & notes on the right). It remembers your choice; Esc or the same button goes back."
+      ]
+    },
+    {
+      "id": 13,
+      "date": "2026-11-23",
+      "title": "Note templates and client context",
+      "items": [
+        "In a ticket’s Time & notes, press Template (next to Notes) to drop a ready-made note into the box, only when you want one. The first [blank] is selected so you can type over it; press Tab to jump to the next. Client, contact, ticket number, your name and date fill in automatically.",
+        "Manage templates: add, edit and remove the team’s shared templates, and check which ones show in your own Template list.",
+        "The ticket panel now shows the client’s other tickets, most recently updated first, with each one’s latest note, and warns about likely duplicates (same contact or similar summary within 2 days)."
+      ]
+    },
+    {
+      "id": 12,
+      "date": "2026-11-22",
+      "title": "Your settings follow you",
+      "items": [
+        "Default board, hidden boards, column layouts, pod, sort, calendar range and theme are saved to your profile, not just this browser.",
+        "Open Gauges on another computer and it looks the way you left it."
+      ]
+    },
+    {
+      "id": 11,
+      "date": "2026-11-22",
+      "title": "Move and resize columns",
+      "items": [
+        "Open next, All open tickets and My tickets: drag a heading left or right to move it, drag its right edge to resize. Double-click the edge to undo one, or Reset columns."
+      ]
+    },
+    {
+      "id": 10,
+      "date": "2026-11-22",
+      "title": "My time calendar upgrades",
+      "items": [
+        "Drag across empty time to log it. Click any empty 15 minutes to log just that.",
+        "Totals for the range: logged, billable, no time entered, average per work day.",
+        "Hold or right-click the My time button to log time up to now from anywhere."
+      ]
+    },
+    {
+      "id": 9,
+      "date": "2026-11-22",
+      "title": "Keyboard shortcuts and alerts",
+      "items": [
+        "Press ? to see shortcuts: J / K to move through tickets, Enter to open, 1–9 to switch boards, M for My time.",
+        "Turn on desktop alerts (account menu) to get a notification when a ticket is assigned to you."
+      ]
+    },
+    {
+      "id": 8,
+      "date": "2026-11-22",
+      "title": "SLA colors match BrightGauge",
+      "items": [
+        "SLA dots and times use BrightGauge colors: yellow past due, purple due now, red under 1 hr, orange 1–3 hrs, green 3–17 hrs, blue later. Past-due rows are highlighted yellow.",
+        "Onsite and Client Engineers don’t show SLA."
+      ]
+    },
+    {
+      "id": 7,
+      "date": "2026-11-22",
+      "title": "Service Board and Onsite gauges",
+      "items": [
+        "New Service Board tab with the BGS - Service Board gauges plus extras.",
+        "Onsite shows the BrightGauge Onsite board gauges under its ticket list.",
+        "Hide any board with the ☰ button next to the star."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Reference Rail: tabs keep the note being typed; width and tab come back after reload.
+from playwright.sync_api import sync_playwright
+B='http://localhost:8099'
+with sync_playwright() as p:
+    b=p.chromium.launch(); c=b.new_context(viewport={'width':1600,'height':950}); pg=c.new_page()
+    errs=[]; pg.on('pageerror', lambda e: errs.append(str(e)[:300]))
+    pg.goto(B+'/#t=449169'); pg.wait_for_timeout(4000)
+    print('tabs:', pg.locator('.rail-tabs button').all_inner_texts())
+    pg.click('button[data-m="note"]'); pg.fill('#teNotes','Checked the switch'); pg.fill('#teNext','Call Chris')
+    pg.click('[data-rail="site"]'); pg.wait_for_timeout(300)
+    pg.click('[data-rail="history"]'); pg.wait_for_timeout(300)
+    pg.type('#teNotes',', lights green')
+    print('note kept:', pg.input_value('#teNotes'))
+    g=pg.locator('.rail-grip').bounding_box(); pg.mouse.move(g['x']+3,g['y']+200); pg.mouse.down(); pg.mouse.move(g['x']+90,g['y']+200,steps=5); pg.mouse.up(); pg.wait_for_timeout(400)
+    w1=pg.evaluate("Math.round(document.getElementById('wsLeft').getBoundingClientRect().width)")
+    pg.click('#teSave'); pg.wait_for_timeout(2500)
+    print('after save tab:', pg.locator('.rail-tabs button[aria-selected=true]').inner_text(), '| toast:', pg.locator('#toast').inner_text())
+    pg2=c.new_page(); pg2.goto(B+'/#t=449169'); pg2.wait_for_timeout(4000)
+    w2=pg2.evaluate("Math.round(document.getElementById('wsLeft').getBoundingClientRect().width)")
+    print('width before/after reload:', w1, w2, '| tab:', pg2.locator('.rail-tabs button[aria-selected=true]').inner_text())
+    pg2.click('#railCollapse'); pg2.wait_for_timeout(300)
+    print('collapsed width:', pg2.evaluate("Math.round(document.getElementById('wsLeft').getBoundingClientRect().width)"))
+    pg2.click('#railCollapse')
+    pg2.screenshot(path='/tmp/rail.png')
+    print('errors:', errs[:3]); b.close()
