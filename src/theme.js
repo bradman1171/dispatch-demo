@@ -1,14 +1,14 @@
 // Applies the saved theme before the page draws (no flash of the wrong colors).
-// Mode: 'auto' (Match My Computer, default), 'light' or 'dark'. Palette: one of the six theme pairs
-// (section 25); Classic Teal is the default and needs no attribute. Older browsers kept the mode under
+// Mode: 'auto' (Match My Computer, default), 'light' or 'dark'. Palette: one of the theme pairs
+// (section 25); Lagoon is the default. Classic Teal is the base styles and needs no attribute. Older browsers kept the mode under
 // 'gauges.theme' (the app's old name): it's read once and moved to 'dispatch.theme'.
 (function () {
   var t = 'auto', p = '';
   try {
     t = localStorage.getItem('dispatch.theme') || localStorage.getItem('gauges.theme') || 'auto';
     if (localStorage.getItem('gauges.theme')) { localStorage.setItem('dispatch.theme', t); localStorage.removeItem('gauges.theme'); }
-    p = localStorage.getItem('dispatch.palette') || '';
-  } catch (e) { /* ignore */ }
+    p = localStorage.getItem('dispatch.palette') || 'lagoon';
+  } catch (e) { t = 'auto'; p = 'lagoon'; }
   if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
   if (p && p !== 'teal') document.documentElement.setAttribute('data-palette', p);
 })();

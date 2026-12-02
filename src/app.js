@@ -6511,7 +6511,7 @@
   }));
   $('setWorkBar').addEventListener('change', (e) => { lsSet('workBar', e.target.checked ? '1' : '0'); renderWorkBar(); });
   $('setRestore').addEventListener('click', () => {
-    applyPalette('teal'); applyTheme('auto'); lsSet('rowDensity', 'comfortable'); document.body.classList.remove('density-compact');
+    applyPalette('lagoon'); applyTheme('auto'); lsSet('rowDensity', 'comfortable'); document.body.classList.remove('density-compact');
     renderSettings(); toast('Original theme restored');
   });
   $('setFull').addEventListener('change', (e) => { lsSet('ticketView', e.target.checked ? 'panel' : 'full'); if (state.openId) setFull(!e.target.checked); });
@@ -7170,7 +7170,7 @@
     ['olive', 'Olive Grove', '#F4F5EF', '#FFFFFF', '#56651C', '#13150C', '#C5D86D', '#1D1F14'],
   ];
   function applyPalette(p, save = true) {
-    const k = PALETTES.some((x) => x[0] === p) ? p : 'teal';
+    const k = PALETTES.some((x) => x[0] === p) ? p : 'lagoon';
     if (k === 'teal') document.documentElement.removeAttribute('data-palette'); else document.documentElement.setAttribute('data-palette', k);
     try { localStorage.setItem('dispatch.palette', k); } catch { /* ignore */ }
     if (save && lsGet('palette') !== k) lsSet('palette', k);
@@ -7179,10 +7179,10 @@
   }
   function renderPalettes() {
     const box = $('setPalette'); if (!box) return;
-    const cur = lsGet('palette') || 'teal';
+    const cur = lsGet('palette') || 'lagoon';
     box.innerHTML = PALETTES.map(([k, name, page, card, acc, dpage, dacc, dcard]) => `<button type="button" class="pal" data-pal="${k}" aria-pressed="${k === cur}" aria-label="${name}">
       <span class="pal-prev"><span class="pal-half" style="background:${page}"><i style="background:${card}"></i><b style="background:${acc}"></b></span><span class="pal-half" style="background:${dpage}"><i style="background:${dcard || 'rgba(255,255,255,.08)'}"></i><b style="background:${dacc}"></b></span></span>
-      <span class="pal-name">${name}${k === 'teal' ? ' <small>Default</small>' : ''}</span></button>`).join('');
+      <span class="pal-name">${name}${k === 'lagoon' ? ' <small>Default</small>' : ''}</span></button>`).join('');
     box.querySelectorAll('[data-pal]').forEach((b) => b.addEventListener('click', () => { applyPalette(b.dataset.pal); toast(`Theme: ${b.querySelector('.pal-name').firstChild.textContent.trim()}`); }));
   }
   let themeMode = 'auto';
