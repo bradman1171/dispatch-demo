@@ -2,6 +2,8 @@
 
 **A service desk dashboard and technician workspace for ConnectWise PSA.**
 
+**[Try the live demo](https://mango-sea-075052e10.4.azurestaticapps.net)**: no sign-in needed, everything runs on made-up sample data.
+
 Dispatch started as a replacement for BrightGauge wall dashboards at a managed IT services company and grew into
 the place technicians actually work their day: pick up the next ticket, log time, schedule onsite visits,
 escalate, and see how the team is doing, on desktop or phone.
